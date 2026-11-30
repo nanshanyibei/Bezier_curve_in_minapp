@@ -1,0 +1,80 @@
+{
+ "prov": "620000",
+ "updatedAt": 1795682359827,
+ "selected": [
+  {
+   "name": "七彩丹霞景区",
+   "title": "File:丹霞地貌，七彩峰叢 - panoramio.jpg",
+   "term": "七彩丹霞",
+   "w": 2592,
+   "h": 1936,
+   "license": "CC BY-SA 3.0",
+   "artist": "ping lin",
+   "page": "https://commons.wikimedia.org/wiki/File:%E4%B8%B9%E9%9C%9E%E5%9C%B0%E8%B2%8C%EF%BC%8C%E4%B8%83%E5%BD%A9%E5%B3%B0%E5%8F%A2_-_panoramio.jpg",
+   "file": "七彩丹霞景区.jpg",
+   "bytes": 164126
+  },
+  {
+   "name": "鸣沙山月牙泉景区",
+   "title": "File:月牙泉鸣沙山.JPG",
+   "term": "鸣沙山月牙泉",
+   "w": 2128,
+   "h": 2832,
+   "license": "CC BY-SA 3.0",
+   "artist": "Kunwang1990",
+   "page": "https://commons.wikimedia.org/wiki/File:%E6%9C%88%E7%89%99%E6%B3%89%E9%B8%A3%E6%B2%99%E5%B1%B1.JPG",
+   "file": "鸣沙山月牙泉景区.jpg",
+   "bytes": 225771
+  },
+  {
+   "name": "麦积山景区",
+   "title": "File:麦积山景区的停车场 - panoramio.jpg",
+   "term": "麦积山景区",
+   "w": 2592,
+   "h": 1944,
+   "license": "CC BY 3.0",
+   "artist": "dayu490301",
+   "page": "https://commons.wikimedia.org/wiki/File:%E9%BA%A6%E7%A7%AF%E5%B1%B1%E6%99%AF%E5%8C%BA%E7%9A%84%E5%81%9C%E8%BD%A6%E5%9C%BA_-_panoramio.jpg",
+   "file": "麦积山景区.jpg",
+   "bytes": 104580
+  },
+  {
+   "name": "崆峒山风景名胜区",
+   "title": "File:崆峒山.jpg",
+   "term": "崆峒山风景名胜区",
+   "w": 4864,
+   "h": 3648,
+   "license": "CC BY-SA 4.0",
+   "artist": "DarthVachel",
+   "page": "https://commons.wikimedia.org/wiki/File:%E5%B4%86%E5%B3%92%E5%B1%B1.jpg",
+   "file": "崆峒山风景名胜区.jpg",
+   "bytes": 246495
+  },
+  {
+   "name": "嘉峪关文物景区",
+   "title": "File:Jiayuguan with Monument.jpg",
+   "term": "嘉峪关文物",
+   "w": 3264,
+   "h": 2448,
+   "license": "CC BY-SA 3.0",
+   "artist": "慕尼黑啤酒",
+   "page": "https://commons.wikimedia.org/wiki/File:Jiayuguan_with_Monument.jpg",
+   "file": "嘉峪关文物景区.jpg",
+   "bytes": 136264
+  }
+ ],
+ "skipped": [
+  {
+   "name": "官鹅沟景区",
+   "reason": "无候选"
+  },
+  {
+   "name": "炳灵寺世界文化遗产旅游区",
+   "reason": "无候选"
+  },
+  {
+   "name": "冶力关旅游区",
+   "reason": "无候选"
+  }
+ ]
+}

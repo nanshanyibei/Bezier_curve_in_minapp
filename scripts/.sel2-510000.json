@@ -1,0 +1,55 @@
+{
+ "prov": "510000",
+ "updatedAt": 1795768634696,
+ "selected": [
+  {
+   "name": "朱德故里景区",
+   "title": "Eight of the Ten Marshals of the PRC exhibit at the Whampoa Military Academy Memorial Hall (2026).jpg",
+   "term": "Zhu De memorial",
+   "w": 3967,
+   "h": 3241,
+   "license": "CC BY 4.0",
+   "artist": "Bookish Worm",
+   "page": "https://commons.wikimedia.org/wiki/File:Eight_of_the_Ten_Marshals_of_the_PRC_exhibit_at_the_Whampoa_Military_Academy_Memorial_Hall_(2026).jpg",
+   "file": "朱德故里景区.jpg",
+   "bytes": 123149
+  },
+  {
+   "name": "邓小平故里旅游区",
+   "title": "Replica of Deng Xiaoping's office at Deng Xiaoping Memorial Museum (20250115103344).jpg",
+   "term": "Deng Xiaoping memorial",
+   "w": 3784,
+   "h": 2523,
+   "license": "CC BY-SA 4.0",
+   "artist": "N509FZ",
+   "page": "https://commons.wikimedia.org/wiki/File:Replica_of_Deng_Xiaoping%27s_office_at_Deng_Xiaoping_Memorial_Museum_(20250115103344).jpg",
+   "file": "邓小平故里旅游区.jpg",
+   "bytes": 106336
+  },
+  {
+   "name": "羌城旅游区",
+   "title": "Maoxian Railway Station.jpg",
+   "term": "Maoxian Qiang",
+   "w": 3935,
+   "h": 2638,
+   "license": "CC0",
+   "artist": "Remixia",
+   "page": "https://commons.wikimedia.org/wiki/File:Maoxian_Railway_Station.jpg",
+   "file": "羌城旅游区.jpg",
+   "bytes": 144023
+  },
+  {
+   "name": "安仁古镇景区",
+   "title": "Anren-Jianchuan-Museum-Erdbeben-02-2012-gje.jpg",
+   "term": "Anren Town",
+   "w": 3456,
+   "h": 5184,
+   "license": "CC BY-SA 4.0",
+   "artist": "Gerd Eichmann",
+   "page": "https://commons.wikimedia.org/wiki/File:Anren-Jianchuan-Museum-Erdbeben-02-2012-gje.jpg",
+   "file": "安仁古镇景区.jpg",
+   "bytes": 266027
+  }
+ ],
+ "skipped": []
+}

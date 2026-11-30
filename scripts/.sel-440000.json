@@ -1,0 +1,168 @@
+{
+ "prov": "440000",
+ "updatedAt": 1795682322145,
+ "selected": [
+  {
+   "name": "万绿湖风景区",
+   "title": "File:河源万绿湖桂山风景区.jpg",
+   "term": "万绿湖风景区",
+   "w": 1706,
+   "h": 1280,
+   "license": "CC BY-SA 4.0",
+   "artist": "伽洛",
+   "page": "https://commons.wikimedia.org/wiki/File:%E6%B2%B3%E6%BA%90%E4%B8%87%E7%BB%BF%E6%B9%96%E6%A1%82%E5%B1%B1%E9%A3%8E%E6%99%AF%E5%8C%BA.jpg",
+   "file": "万绿湖风景区.jpg",
+   "bytes": 122195
+  },
+  {
+   "name": "开平碉楼文化旅游区",
+   "title": "File:开平碉楼石碑.jpg",
+   "term": "开平碉楼",
+   "w": 4032,
+   "h": 3024,
+   "license": "CC BY-SA 4.0",
+   "artist": "宝安区浩哥",
+   "page": "https://commons.wikimedia.org/wiki/File:%E5%BC%80%E5%B9%B3%E7%A2%89%E6%A5%BC%E7%9F%B3%E7%A2%91.jpg",
+   "file": "开平碉楼文化旅游区.jpg",
+   "bytes": 244041
+  },
+  {
+   "name": "星湖旅游景区",
+   "title": "File:View from Observation Deck of Zhaoqing Railway Station, Star Lake of Zhaoqing 20251208.jpg",
+   "term": "星湖旅游景区",
+   "w": 4096,
+   "h": 3072,
+   "license": "CC BY-SA 4.0",
+   "artist": "Jasonjiang.1998",
+   "page": "https://commons.wikimedia.org/wiki/File:View_from_Observation_Deck_of_Zhaoqing_Railway_Station,_Star_Lake_of_Zhaoqing_20251208.jpg",
+   "file": "星湖旅游景区.jpg",
+   "bytes": 143130
+  },
+  {
+   "name": "惠州西湖旅游景区",
+   "title": "File:West Lake in Huizhou.jpg",
+   "term": "惠州西湖",
+   "w": 1600,
+   "h": 1200,
+   "license": "CC BY-SA 4.0",
+   "artist": "Chintunglee",
+   "page": "https://commons.wikimedia.org/wiki/File:West_Lake_in_Huizhou.jpg",
+   "file": "惠州西湖旅游景区.jpg",
+   "bytes": 87976
+  },
+  {
+   "name": "孙中山故里旅游区",
+   "title": "File:1912年3月29日南京临时政府各部总次长、卫戍总督、各军师旅司令官在南京愚园为孙中山举行饯别会后合影.jpg",
+   "term": "孙中山故里",
+   "w": 720,
+   "h": 570,
+   "license": "Public domain",
+   "artist": "Unknown authorUnknown author",
+   "page": "https://commons.wikimedia.org/wiki/File:1912%E5%B9%B43%E6%9C%8829%E6%97%A5%E5%8D%97%E4%BA%AC%E4%B8%B4%E6%97%B6%E6%94%BF%E5%BA%9C%E5%90%84%E9%83%A8%E6%80%BB%E6%AC%A1%E9%95%BF%E3%80%81%E5%8D%AB%E6%88%8D%E6%80%BB%E7%9D%A3%E3%80%81%E5%90%84%E5%86%9B%E5%B8%88%E6%97%85%E5%8F%B8%E4%BB%A4%E5%AE%98%E5%9C%A8%E5%8D%97%E4%BA%AC%E6%84%9A%E5%9B%AD%E4%B8%BA%E5%AD%99%E4%B8%AD%E5%B1%B1%E4%B8%BE%E8%A1%8C%E9%A5%AF%E5%88%AB%E4%BC%9A%E5%90%8E%E5%90%88%E5%BD%B1.jpg",
+   "file": "孙中山故里旅游区.jpg",
+   "bytes": 118022
+  },
+  {
+   "name": "罗浮山景区",
+   "title": "File:2010 惠州 罗浮山 - panoramio.jpg",
+   "term": "罗浮山",
+   "w": 3504,
+   "h": 2336,
+   "license": "CC BY-SA 3.0",
+   "artist": "张元柏",
+   "page": "https://commons.wikimedia.org/wiki/File:2010_%E6%83%A0%E5%B7%9E_%E7%BD%97%E6%B5%AE%E5%B1%B1_-_panoramio.jpg",
+   "file": "罗浮山景区.jpg",
+   "bytes": 74576
+  },
+  {
+   "name": "西樵山景区",
+   "title": "File:Gate of Mount SaiCiu (NORTH).jpg",
+   "term": "西樵山",
+   "w": 4608,
+   "h": 3456,
+   "license": "CC BY-SA 4.0",
+   "artist": "PQ77wd",
+   "page": "https://commons.wikimedia.org/wiki/File:Gate_of_Mount_SaiCiu_(NORTH).jpg",
+   "file": "西樵山景区.jpg",
+   "bytes": 189510
+  },
+  {
+   "name": "丹霞山景区",
+   "title": "File:韶关丹霞山景区 - panoramio.jpg",
+   "term": "丹霞山景区",
+   "w": 3646,
+   "h": 2043,
+   "license": "CC BY 3.0",
+   "artist": "gdczjkk",
+   "page": "https://commons.wikimedia.org/wiki/File:%E9%9F%B6%E5%85%B3%E4%B8%B9%E9%9C%9E%E5%B1%B1%E6%99%AF%E5%8C%BA_-_panoramio.jpg",
+   "file": "丹霞山景区.jpg",
+   "bytes": 76834
+  },
+  {
+   "name": "地下河旅游景区",
+   "title": "File:PSM V49 D269 The subterranean river midroi.jpg",
+   "term": "地下河",
+   "w": 1678,
+   "h": 1150,
+   "license": "Public domain",
+   "artist": "Unknown authorUnknown author",
+   "page": "https://commons.wikimedia.org/wiki/File:PSM_V49_D269_The_subterranean_river_midroi.jpg",
+   "file": "地下河旅游景区.jpg",
+   "bytes": 257052
+  },
+  {
+   "name": "白云山景区",
+   "title": "File:印章 白云山樵1.jpg",
+   "term": "白云山",
+   "w": 932,
+   "h": 952,
+   "license": "Public domain",
+   "artist": "",
+   "page": "https://commons.wikimedia.org/wiki/File:%E5%8D%B0%E7%AB%A0_%E7%99%BD%E4%BA%91%E5%B1%B1%E6%A8%B51.jpg",
+   "file": "白云山景区.jpg",
+   "bytes": 73272
+  },
+  {
+   "name": "华侨城旅游度假区",
+   "title": "File:SZ 深圳 Shenzhen 南山區 Nanshan 華僑城站 Overseas Chinese Town Station January 2024 R12S 01.jpg",
+   "term": "华侨城旅游度假区",
+   "w": 4000,
+   "h": 3000,
+   "license": "CC0",
+   "artist": "NAnuMORE KWANA Simonz",
+   "page": "https://commons.wikimedia.org/wiki/File:SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E5%8D%97%E5%B1%B1%E5%8D%80_Nanshan_%E8%8F%AF%E5%83%91%E5%9F%8E%E7%AB%99_Overseas_Chinese_Town_Station_January_2024_R12S_01.jpg",
+   "file": "华侨城旅游度假区.jpg",
+   "bytes": 138729
+  },
+  {
+   "name": "长隆旅游度假区",
+   "title": "File:Guangzhou Chimelong Tourist Resort 20230428-02.jpg",
+   "term": "长隆旅游度假区",
+   "w": 3120,
+   "h": 4160,
+   "license": "CC BY-SA 4.0",
+   "artist": "中少",
+   "page": "https://commons.wikimedia.org/wiki/File:Guangzhou_Chimelong_Tourist_Resort_20230428-02.jpg",
+   "file": "长隆旅游度假区.jpg",
+   "bytes": 258187
+  }
+ ],
+ "skipped": [
+  {
+   "name": "海陵岛大角湾海上丝路旅游区",
+   "reason": "无候选"
+  },
+  {
+   "name": "长鹿旅游休博园",
+   "reason": "无候选"
+  },
+  {
+   "name": "雁南飞茶田景区",
+   "reason": "无候选"
+  },
+  {
+   "name": "观澜湖休闲旅游区",
+   "reason": "无候选"
+  }
+ ]
+}

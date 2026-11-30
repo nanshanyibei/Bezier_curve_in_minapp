@@ -1,0 +1,128 @@
+{
+ "prov": "420000",
+ "updatedAt": 1795682154321,
+ "selected": [
+  {
+   "name": "三峡大瀑布景区",
+   "title": "File:宜昌三峡大瀑布小瀑布.jpg",
+   "term": "三峡大瀑布景区",
+   "w": 3024,
+   "h": 4032,
+   "license": "CC BY-SA 4.0",
+   "artist": "Fxqf",
+   "page": "https://commons.wikimedia.org/wiki/File:%E5%AE%9C%E6%98%8C%E4%B8%89%E5%B3%A1%E5%A4%A7%E7%80%91%E5%B8%83%E5%B0%8F%E7%80%91%E5%B8%83.jpg",
+   "file": "三峡大瀑布景区.jpg",
+   "bytes": 268677
+  },
+  {
+   "name": "腾龙洞景区",
+   "title": "File:腾龙洞 - panoramio.jpg",
+   "term": "腾龙洞",
+   "w": 4608,
+   "h": 3072,
+   "license": "CC BY 3.0",
+   "artist": "guan",
+   "page": "https://commons.wikimedia.org/wiki/File:%E8%85%BE%E9%BE%99%E6%B4%9E_-_panoramio.jpg",
+   "file": "腾龙洞景区.jpg",
+   "bytes": 82598
+  },
+  {
+   "name": "古隆中景区",
+   "title": "File:湖北 襄阳古隆中景区大门 - panoramio.jpg",
+   "term": "古隆中景区",
+   "w": 4352,
+   "h": 3264,
+   "license": "CC BY-SA 3.0",
+   "artist": "Nyx Ning",
+   "page": "https://commons.wikimedia.org/wiki/File:%E6%B9%96%E5%8C%97_%E8%A5%84%E9%98%B3%E5%8F%A4%E9%9A%86%E4%B8%AD%E6%99%AF%E5%8C%BA%E5%A4%A7%E9%97%A8_-_panoramio.jpg",
+   "file": "古隆中景区.jpg",
+   "bytes": 256557
+  },
+  {
+   "name": "三国赤壁古战场景区",
+   "title": "File:三国赤壁古战场景区大门.jpg",
+   "term": "三国赤壁古战场景区",
+   "w": 3600,
+   "h": 2160,
+   "license": "CC BY-SA 4.0",
+   "artist": "Ddayzzz",
+   "page": "https://commons.wikimedia.org/wiki/File:%E4%B8%89%E5%9B%BD%E8%B5%A4%E5%A3%81%E5%8F%A4%E6%88%98%E5%9C%BA%E6%99%AF%E5%8C%BA%E5%A4%A7%E9%97%A8.jpg",
+   "file": "三国赤壁古战场景区.jpg",
+   "bytes": 107374
+  },
+  {
+   "name": "恩施大峡谷景区",
+   "title": "File:Enshi Grand Canyon 20240725.jpg",
+   "term": "恩施大峡谷",
+   "w": 12032,
+   "h": 9024,
+   "license": "CC BY-SA 4.0",
+   "artist": "HoweyYuan",
+   "page": "https://commons.wikimedia.org/wiki/File:Enshi_Grand_Canyon_20240725.jpg",
+   "file": "恩施大峡谷景区.jpg",
+   "bytes": 247371
+  },
+  {
+   "name": "武当山风景区",
+   "title": "File:Wudangshan 2003 10.jpg",
+   "term": "武当山风景区",
+   "w": 1632,
+   "h": 1224,
+   "license": "Public domain",
+   "artist": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Wudangshan_2003_10.jpg",
+   "file": "武当山风景区.jpg",
+   "bytes": 132927
+  },
+  {
+   "name": "三峡人家风景区",
+   "title": "File:长江三峡最美的地方-三峡人家.jpg",
+   "term": "三峡人家",
+   "w": 5616,
+   "h": 3744,
+   "license": "CC BY-SA 3.0",
+   "artist": "Zbingo",
+   "page": "https://commons.wikimedia.org/wiki/File:%E9%95%BF%E6%B1%9F%E4%B8%89%E5%B3%A1%E6%9C%80%E7%BE%8E%E7%9A%84%E5%9C%B0%E6%96%B9-%E4%B8%89%E5%B3%A1%E4%BA%BA%E5%AE%B6.jpg",
+   "file": "三峡人家风景区.jpg",
+   "bytes": 170014
+  }
+ ],
+ "skipped": [
+  {
+   "name": "麻城龟峰山景区",
+   "reason": "无候选"
+  },
+  {
+   "name": "明显陵文化旅游景区",
+   "reason": "下载/压缩失败"
+  },
+  {
+   "name": "木兰文化生态旅游区",
+   "reason": "无候选"
+  },
+  {
+   "name": "三峡大坝－屈原故里文化旅游区",
+   "reason": "无候选"
+  },
+  {
+   "name": "黄鹤楼公园",
+   "reason": "无候选"
+  },
+  {
+   "name": "东湖景区",
+   "reason": "无候选"
+  },
+  {
+   "name": "清江画廊景区",
+   "reason": "无候选"
+  },
+  {
+   "name": "神农架生态旅游区",
+   "reason": "无候选"
+  },
+  {
+   "name": "神农溪纤夫文化旅游区",
+   "reason": "无候选"
+  }
+ ]
+}

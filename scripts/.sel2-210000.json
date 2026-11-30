@@ -1,0 +1,19 @@
+{
+ "prov": "210000",
+ "updatedAt": 1795767925536,
+ "selected": [
+  {
+   "name": "红海滩风景廊道景区",
+   "title": "盘锦红海滩.JPG",
+   "term": "Panjin Red Beach",
+   "w": 1280,
+   "h": 960,
+   "license": "CC BY-SA 3.0",
+   "artist": "吴张帆",
+   "page": "https://commons.wikimedia.org/wiki/File:%E7%9B%98%E9%94%A6%E7%BA%A2%E6%B5%B7%E6%BB%A9.JPG",
+   "file": "红海滩风景廊道景区.jpg",
+   "bytes": 160200
+  }
+ ],
+ "skipped": []
+}

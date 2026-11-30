@@ -1,0 +1,67 @@
+{
+ "prov": "540000",
+ "updatedAt": 1795682718391,
+ "selected": [
+  {
+   "name": "雅鲁藏布大峡谷景区",
+   "title": "File:雅鲁藏布大峡谷 - panoramio.jpg",
+   "term": "雅鲁藏布大峡谷",
+   "w": 4206,
+   "h": 2720,
+   "license": "CC BY-SA 3.0",
+   "artist": "mayanming",
+   "page": "https://commons.wikimedia.org/wiki/File:%E9%9B%85%E9%B2%81%E8%97%8F%E5%B8%83%E5%A4%A7%E5%B3%A1%E8%B0%B7_-_panoramio.jpg",
+   "file": "雅鲁藏布大峡谷景区.jpg",
+   "bytes": 120951
+  },
+  {
+   "name": "扎什伦布寺景区",
+   "title": "File:扎什伦布寺朱砂手印.jpg",
+   "term": "扎什伦布寺",
+   "w": 3024,
+   "h": 4032,
+   "license": "CC BY-SA 4.0",
+   "artist": "NAN LIU",
+   "page": "https://commons.wikimedia.org/wiki/File:%E6%89%8E%E4%BB%80%E4%BC%A6%E5%B8%83%E5%AF%BA%E6%9C%B1%E7%A0%82%E6%89%8B%E5%8D%B0.jpg",
+   "file": "扎什伦布寺景区.jpg",
+   "bytes": 232877
+  },
+  {
+   "name": "大昭寺景区",
+   "title": "File:Jokhang Temple Lhasa Tibet China 西藏 拉萨 大昭寺 - panoramio (5).jpg",
+   "term": "大昭寺",
+   "w": 2400,
+   "h": 1800,
+   "license": "CC BY 3.0",
+   "artist": "Hiroki Ogawa",
+   "page": "https://commons.wikimedia.org/wiki/File:Jokhang_Temple_Lhasa_Tibet_China_%E8%A5%BF%E8%97%8F_%E6%8B%89%E8%90%A8_%E5%A4%A7%E6%98%AD%E5%AF%BA_-_panoramio_(5).jpg",
+   "file": "大昭寺景区.jpg",
+   "bytes": 182389
+  },
+  {
+   "name": "巴松措景区",
+   "title": "File:Basum Lake 01.jpg",
+   "term": "巴松措",
+   "w": 800,
+   "h": 566,
+   "license": "CC BY 2.0",
+   "artist": "Gao from Beijing, China",
+   "page": "https://commons.wikimedia.org/wiki/File:Basum_Lake_01.jpg",
+   "file": "巴松措景区.jpg",
+   "bytes": 87591
+  },
+  {
+   "name": "布达拉宫景区",
+   "title": "File:布达拉宫.jpg",
+   "term": "布达拉宫",
+   "w": 2809,
+   "h": 1867,
+   "license": "CC BY-SA 3.0",
+   "artist": "Coolmanjackey",
+   "page": "https://commons.wikimedia.org/wiki/File:%E5%B8%83%E8%BE%BE%E6%8B%89%E5%AE%AB.jpg",
+   "file": "布达拉宫景区.jpg",
+   "bytes": 139536
+  }
+ ],
+ "skipped": []
+}

@@ -1,0 +1,264 @@
+{
+ "prov": "320000",
+ "updatedAt": 1795681982574,
+ "selected": [
+  {
+   "name": "连岛景区",
+   "title": "File:青岛朝连岛灯塔设计图0.jpg",
+   "term": "连岛",
+   "w": 2080,
+   "h": 1422,
+   "license": "Public domain",
+   "artist": "Hafenbau Amt Tsingtau",
+   "page": "https://commons.wikimedia.org/wiki/File:%E9%9D%92%E5%B2%9B%E6%9C%9D%E8%BF%9E%E5%B2%9B%E7%81%AF%E5%A1%94%E8%AE%BE%E8%AE%A1%E5%9B%BE0.jpg",
+   "file": "连岛景区.jpg",
+   "bytes": 148082
+  },
+  {
+   "name": "洪泽湖湿地景区",
+   "title": "File:洪泽湖湿地.jpg",
+   "term": "洪泽湖湿地",
+   "w": 1600,
+   "h": 1066,
+   "license": "CC BY-SA 4.0",
+   "artist": "Huyushao520",
+   "page": "https://commons.wikimedia.org/wiki/File:%E6%B4%AA%E6%B3%BD%E6%B9%96%E6%B9%BF%E5%9C%B0.jpg",
+   "file": "洪泽湖湿地景区.jpg",
+   "bytes": 107279
+  },
+  {
+   "name": "惠山古镇景区",
+   "title": "File:Platform, Huishan Ancient Town Station, Wuxi Metro 20260813.jpg",
+   "term": "惠山古镇",
+   "w": 4067,
+   "h": 3050,
+   "license": "CC BY-SA 4.0",
+   "artist": "Jasonjiang.1998",
+   "page": "https://commons.wikimedia.org/wiki/File:Platform,_Huishan_Ancient_Town_Station,_Wuxi_Metro_20260813.jpg",
+   "file": "惠山古镇景区.jpg",
+   "bytes": 240816
+  },
+  {
+   "name": "春秋淹城旅游区",
+   "title": "File:春秋淹城乐园 - panoramio.jpg",
+   "term": "春秋淹城",
+   "w": 3264,
+   "h": 2448,
+   "license": "CC BY-SA 3.0",
+   "artist": "Sinopitt Xu",
+   "page": "https://commons.wikimedia.org/wiki/File:%E6%98%A5%E7%A7%8B%E6%B7%B9%E5%9F%8E%E4%B9%90%E5%9B%AD_-_panoramio.jpg",
+   "file": "春秋淹城旅游区.jpg",
+   "bytes": 183846
+  },
+  {
+   "name": "茅山景区",
+   "title": "File:Maoshan scenic area terminal (Jan 2022).jpg",
+   "term": "茅山景区",
+   "w": 4624,
+   "h": 3472,
+   "license": "CC BY-SA 4.0",
+   "artist": "Leiem",
+   "page": "https://commons.wikimedia.org/wiki/File:Maoshan_scenic_area_terminal_(Jan_2022).jpg",
+   "file": "茅山景区.jpg",
+   "bytes": 236366
+  },
+  {
+   "name": "天目湖景区",
+   "title": "File:天目湖景区大门.JPG",
+   "term": "天目湖景区",
+   "w": 3264,
+   "h": 2448,
+   "license": "CC BY-SA 4.0",
+   "artist": "赵文博",
+   "page": "https://commons.wikimedia.org/wiki/File:%E5%A4%A9%E7%9B%AE%E6%B9%96%E6%99%AF%E5%8C%BA%E5%A4%A7%E9%97%A8.JPG",
+   "file": "天目湖景区.jpg",
+   "bytes": 54211
+  },
+  {
+   "name": "沙家浜－虞山尚湖旅游区",
+   "title": "File:1967-08 1967年 沙家浜.jpg",
+   "term": "沙家浜",
+   "w": 1536,
+   "h": 989,
+   "license": "Public domain",
+   "artist": "《人民画报》",
+   "page": "https://commons.wikimedia.org/wiki/File:1967-08_1967%E5%B9%B4_%E6%B2%99%E5%AE%B6%E6%B5%9C.jpg",
+   "file": "沙家浜_虞山尚湖旅游区.jpg",
+   "bytes": 126902
+  },
+  {
+   "name": "太湖旅游区",
+   "title": "File:Taihu.JPG",
+   "term": "太湖",
+   "w": 1280,
+   "h": 960,
+   "license": "Public domain",
+   "artist": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Taihu.JPG",
+   "file": "太湖旅游区.jpg",
+   "bytes": 139928
+  },
+  {
+   "name": "金鸡湖旅游区",
+   "title": "File:苏州金鸡湖.jpg",
+   "term": "金鸡湖",
+   "w": 4032,
+   "h": 3024,
+   "license": "CC BY-SA 4.0",
+   "artist": "木靈芝",
+   "page": "https://commons.wikimedia.org/wiki/File:%E8%8B%8F%E5%B7%9E%E9%87%91%E9%B8%A1%E6%B9%96.jpg",
+   "file": "金鸡湖旅游区.jpg",
+   "bytes": 111299
+  },
+  {
+   "name": "溱湖旅游景区",
+   "title": "File:Han Qinhu.jpg",
+   "term": "溱湖",
+   "w": 900,
+   "h": 1019,
+   "license": "Public domain",
+   "artist": "Unknown authorUnknown author",
+   "page": "https://commons.wikimedia.org/wiki/File:Han_Qinhu.jpg",
+   "file": "溱湖旅游景区.jpg",
+   "bytes": 153582
+  },
+  {
+   "name": "瘦西湖风景区",
+   "title": "File:扬州瘦西湖, 2009-01-28 03.jpg",
+   "term": "瘦西湖风景区",
+   "w": 3264,
+   "h": 2448,
+   "license": "CC BY 3.0",
+   "artist": "江上清风1961",
+   "page": "https://commons.wikimedia.org/wiki/File:%E6%89%AC%E5%B7%9E%E7%98%A6%E8%A5%BF%E6%B9%96,_2009-01-28_03.jpg",
+   "file": "瘦西湖风景区.jpg",
+   "bytes": 111135
+  },
+  {
+   "name": "夫子庙－秦淮风光带",
+   "title": "File:南京夫子庙 08.jpg",
+   "term": "夫子庙－秦淮风光带",
+   "w": 3968,
+   "h": 2976,
+   "license": "CC BY-SA 4.0",
+   "artist": "Liuxingy",
+   "page": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E4%BA%AC%E5%A4%AB%E5%AD%90%E5%BA%99_08.jpg",
+   "file": "夫子庙_秦淮风光带.jpg",
+   "bytes": 183913
+  },
+  {
+   "name": "苏州园林",
+   "title": "File:Classical Gardens of Suzhou pavilion, August 2016.jpg",
+   "term": "苏州园林",
+   "w": 4208,
+   "h": 2368,
+   "license": "CC0",
+   "artist": "Jason Zhang",
+   "page": "https://commons.wikimedia.org/wiki/File:Classical_Gardens_of_Suzhou_pavilion,_August_2016.jpg",
+   "file": "苏州园林.jpg",
+   "bytes": 161621
+  },
+  {
+   "name": "同里古镇景区",
+   "title": "File:同里古镇 - panoramio.jpg",
+   "term": "同里古镇",
+   "w": 3264,
+   "h": 2176,
+   "license": "CC BY-SA 3.0",
+   "artist": "山海风",
+   "page": "https://commons.wikimedia.org/wiki/File:%E5%90%8C%E9%87%8C%E5%8F%A4%E9%95%87_-_panoramio.jpg",
+   "file": "同里古镇景区.jpg",
+   "bytes": 110741
+  },
+  {
+   "name": "灵山大佛景区",
+   "title": "File:无锡灵山大佛景区 - panoramio.jpg",
+   "term": "灵山大佛景区",
+   "w": 2048,
+   "h": 1536,
+   "license": "CC BY-SA 3.0",
+   "artist": "东京村子",
+   "page": "https://commons.wikimedia.org/wiki/File:%E6%97%A0%E9%94%A1%E7%81%B5%E5%B1%B1%E5%A4%A7%E4%BD%9B%E6%99%AF%E5%8C%BA_-_panoramio.jpg",
+   "file": "灵山大佛景区.jpg",
+   "bytes": 114438
+  },
+  {
+   "name": "中央电视台无锡影视基地三国水浒城景区",
+   "title": "File:中央电视台彩色电视中心 (cropped).jpg",
+   "term": "中央电视",
+   "w": 1733,
+   "h": 2310,
+   "license": "CC BY-SA 4.0",
+   "artist": "維基小霸王",
+   "page": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%A4%AE%E7%94%B5%E8%A7%86%E5%8F%B0%E5%BD%A9%E8%89%B2%E7%94%B5%E8%A7%86%E4%B8%AD%E5%BF%83_(cropped).jpg",
+   "file": "中央电视台无锡影视基地三国水浒城景区.jpg",
+   "bytes": 259848
+  },
+  {
+   "name": "花果山景区",
+   "title": "File:花果山景区 IMG 9094.jpg",
+   "term": "花果山景区",
+   "w": 4032,
+   "h": 3024,
+   "license": "CC BY-SA 4.0",
+   "artist": "David290",
+   "page": "https://commons.wikimedia.org/wiki/File:%E8%8A%B1%E6%9E%9C%E5%B1%B1%E6%99%AF%E5%8C%BA_IMG_9094.jpg",
+   "file": "花果山景区.jpg",
+   "bytes": 205368
+  },
+  {
+   "name": "云龙湖景区",
+   "title": "File:云龙湖苏公塔.jpg",
+   "term": "云龙湖",
+   "w": 3000,
+   "h": 4000,
+   "license": "CC0",
+   "artist": "H2v5o68z",
+   "page": "https://commons.wikimedia.org/wiki/File:%E4%BA%91%E9%BE%99%E6%B9%96%E8%8B%8F%E5%85%AC%E5%A1%94.jpg",
+   "file": "云龙湖景区.jpg",
+   "bytes": 256753
+  },
+  {
+   "name": "－中山陵园风景区",
+   "title": "File:China-Nanjing (2024) Mausoleum of Sun Yat Sen 中山陵 - img 08.jpg",
+   "term": "－中山陵园风景区",
+   "w": 2776,
+   "h": 3701,
+   "license": "CC BY 4.0",
+   "artist": "Chainwit.",
+   "page": "https://commons.wikimedia.org/wiki/File:China-Nanjing_(2024)_Mausoleum_of_Sun_Yat_Sen_%E4%B8%AD%E5%B1%B1%E9%99%B5_-_img_08.jpg",
+   "file": "_中山陵园风景区.jpg",
+   "bytes": 257695
+  }
+ ],
+ "skipped": [
+  {
+   "name": "鼋头渚旅游风景区",
+   "reason": "无候选"
+  },
+  {
+   "name": "金山·焦山·北固山风景区",
+   "reason": "无候选"
+  },
+  {
+   "name": "濠河风景区",
+   "reason": "无候选"
+  },
+  {
+   "name": "环球恐龙城休闲旅游区",
+   "reason": "无候选"
+  },
+  {
+   "name": "周庄古镇景区",
+   "reason": "无候选"
+  },
+  {
+   "name": "中华麋鹿园景区",
+   "reason": "无候选"
+  },
+  {
+   "name": "周恩来故里景区",
+   "reason": "无候选"
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "prov": "210000",
+ "updatedAt": 1795681648918,
+ "selected": [
+  {
+   "name": "五女山景区",
+   "title": "File:五女山远景.jpg",
+   "term": "五女山",
+   "w": 1144,
+   "h": 763,
+   "license": "CC BY-SA 3.0",
+   "artist": "User:Ndpy007",
+   "page": "https://commons.wikimedia.org/wiki/File:%E4%BA%94%E5%A5%B3%E5%B1%B1%E8%BF%9C%E6%99%AF.jpg",
+   "file": "五女山景区.jpg",
+   "bytes": 101294
+  },
+  {
+   "name": "本溪水洞景区",
+   "title": "File:本溪水洞洞口.jpg",
+   "term": "本溪水洞",
+   "w": 1200,
+   "h": 900,
+   "license": "CC BY-SA 3.0",
+   "artist": "Unsonique",
+   "page": "https://commons.wikimedia.org/wiki/File:%E6%9C%AC%E6%BA%AA%E6%B0%B4%E6%B4%9E%E6%B4%9E%E5%8F%A3.jpg",
+   "file": "本溪水洞景区.jpg",
+   "bytes": 210832
+  },
+  {
+   "name": "金石滩景区",
+   "title": "File:金石滩.jpg",
+   "term": "金石滩",
+   "w": 4608,
+   "h": 2760,
+   "license": "CC BY 4.0",
+   "artist": "红烧腰果",
+   "page": "https://commons.wikimedia.org/wiki/File:%E9%87%91%E7%9F%B3%E6%BB%A9.jpg",
+   "file": "金石滩景区.jpg",
+   "bytes": 153265
+  },
+  {
+   "name": "沈阳植物园",
+   "title": "File:Concourse, Shenyang Botanical Garden Station, SYMTR 202506.jpg",
+   "term": "沈阳植物园",
+   "w": 4624,
+   "h": 3472,
+   "license": "CC BY-SA 4.0",
+   "artist": "EddieZhang0128",
+   "page": "https://commons.wikimedia.org/wiki/File:Concourse,_Shenyang_Botanical_Garden_Station,_SYMTR_202506.jpg",
+   "file": "沈阳植物园.jpg",
+   "bytes": 153856
+  },
+  {
+   "name": "老虎滩海洋公园—老虎滩极地馆",
+   "title": "File:大连老虎滩海洋公园, 2009-07-14 02.jpg",
+   "term": "老虎滩海洋公园—老虎滩极地馆",
+   "w": 3264,
+   "h": 2448,
+   "license": "CC BY 3.0",
+   "artist": "江上清风1961",
+   "page": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E8%BF%9E%E8%80%81%E8%99%8E%E6%BB%A9%E6%B5%B7%E6%B4%8B%E5%85%AC%E5%9B%AD,_2009-07-14_02.jpg",
+   "file": "老虎滩海洋公园_老虎滩极地馆.jpg",
+   "bytes": 143259
+  },
+  {
+   "name": "千山景区",
+   "title": "File:千山.jpg",
+   "term": "千山景区",
+   "w": 4608,
+   "h": 3456,
+   "license": "CC0",
+   "artist": "红烧腰果",
+   "page": "https://commons.wikimedia.org/wiki/File:%E5%8D%83%E5%B1%B1.jpg",
+   "file": "千山景区.jpg",
+   "bytes": 189896
+  }
+ ],
+ "skipped": [
+  {
+   "name": "红海滩风景廊道景区",
+   "reason": "无候选"
+  }
+ ]
+}

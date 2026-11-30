@@ -83,6 +83,47 @@ const SPOTS = [
 ];
 
 (async () => {
+  if (process.argv[2]) {
+    for (const t of process.argv.slice(2)) {
+      if (t.startsWith('info:')) {
+        const title = t.slice(5);
+        const u = 'https://commons.wikimedia.org/w/api.php?action=query&format=json&titles='
+          + encodeURIComponent(title) + '&prop=imageinfo&iiprop=url|size|extmetadata';
+        const j = await getJson(u);
+        const p = j.query && j.query.pages ? Object.values(j.query.pages)[0] : null;
+        if (!p || !p.imageinfo) { console.log('\n[info:' + title + '] 无数据'); continue; }
+        const ii = p.imageinfo[0];
+        const md = ii.extmetadata || {};
+        const pick = (k) => strip(md[k] && md[k].value);
+        console.log('\n[info] ' + p.title + ' | ' + ii.width + 'x' + ii.height);
+        console.log('  描述: ' + pick('ImageDescription').slice(0, 300));
+        console.log('  分类: ' + pick('Categories').slice(0, 200));
+        console.log('  授权: ' + pick('LicenseShortName') + ' | 作者: ' + pick('Artist').slice(0, 60));
+        console.log('  页面: ' + ii.descriptionurl);
+        console.log('  原图: ' + ii.url);
+        continue;
+      }
+      if (t.startsWith('cat:')) {
+        const cm = t.slice(4);
+        const u = 'https://commons.wikimedia.org/w/api.php?action=query&format=json&list=categorymembers'
+          + '&cmtitle=' + encodeURIComponent('Category:' + cm) + '&cmlimit=30&cmtype=file';
+        let j;
+        try { j = await getJson(u); } catch (e) { console.log('\n[cat:' + cm + '] err ' + e.message); continue; }
+        const mem = (j.query && j.query.categorymembers) || [];
+        console.log('\n[cat:' + cm + '] ' + mem.length + ' 个文件');
+        mem.slice(0, 30).forEach((m) => console.log('  - ' + m.title));
+        continue;
+      }
+      console.log('\n[' + t + ']');
+      let list = [];
+      try { list = await search(t, 8); } catch (e) { console.log('  ! err ' + e.message); continue; }
+      if (!list.length) console.log('  无结果');
+      list.slice(0, 8).forEach((c) => {
+        console.log('  - ' + c.title + ' | ' + c.w + 'x' + c.h + ' | ' + c.license + ' | ' + c.artist.slice(0, 30));
+      });
+    }
+    return;
+  }
   const out = [];
   for (const [name, terms] of SPOTS) {
     console.log('\n=== ' + name + ' ===');

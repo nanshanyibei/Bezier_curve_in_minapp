@@ -1,0 +1,7 @@
+[
+  {
+    "TableName": "attraction_details",
+    "CommandType": "COMMAND",
+    "Command": "{\"aggregate\":\"attraction_details\",\"pipeline\":[{\"$match\":{\"_id\":{\"$regex\":\"^p_\"}}},{\"$project\":{\"adcode\":\"$_id\",\"total\":{\"$size\":\"$spots\"},\"withImg\":{\"$size\":{\"$filter\":{\"input\":\"$spots\",\"as\":\"s\",\"cond\":{\"$gt\":[{\"$strLenCP\":{\"$ifNull\":[\"$$s.img\",\"\"]}},0]}}}}}},{\"$sort\":{\"adcode\":1}}],\"cursor\":{}}"
+  }
+]

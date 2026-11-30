@@ -1,0 +1,104 @@
+{
+ "prov": "520000",
+ "updatedAt": 1795682265978,
+ "selected": [
+  {
+   "name": "万峰林景区",
+   "title": "File:万峰林 - panoramio.jpg",
+   "term": "万峰林",
+   "w": 2044,
+   "h": 1534,
+   "license": "CC BY-SA 3.0",
+   "artist": "JtWang",
+   "page": "https://commons.wikimedia.org/wiki/File:%E4%B8%87%E5%B3%B0%E6%9E%97_-_panoramio.jpg",
+   "file": "万峰林景区.jpg",
+   "bytes": 166824
+  },
+  {
+   "name": "织金洞景区",
+   "title": "File:Zhijin Cave Entrance 2019 01.jpg",
+   "term": "织金洞",
+   "w": 4032,
+   "h": 3024,
+   "license": "CC BY-SA 4.0",
+   "artist": "Esiymbro",
+   "page": "https://commons.wikimedia.org/wiki/File:Zhijin_Cave_Entrance_2019_01.jpg",
+   "file": "织金洞景区.jpg",
+   "bytes": 257398
+  },
+  {
+   "name": "镇远古城旅游景区",
+   "title": "File:Zhenyuan gushi street.jpg",
+   "term": "镇远古城",
+   "w": 3264,
+   "h": 1836,
+   "license": "CC BY-SA 3.0",
+   "artist": "Popolon",
+   "page": "https://commons.wikimedia.org/wiki/File:Zhenyuan_gushi_street.jpg",
+   "file": "镇远古城旅游景区.jpg",
+   "bytes": 144118
+  },
+  {
+   "name": "梵净山旅游区",
+   "title": "File:梵净山 - panoramio.jpg",
+   "term": "梵净山",
+   "w": 4416,
+   "h": 3312,
+   "license": "CC BY-SA 3.0",
+   "artist": "chp13579753",
+   "page": "https://commons.wikimedia.org/wiki/File:%E6%A2%B5%E5%87%80%E5%B1%B1_-_panoramio.jpg",
+   "file": "梵净山旅游区.jpg",
+   "bytes": 173075
+  },
+  {
+   "name": "青岩古镇景区",
+   "title": "File:青岩古镇, 贵州 202403.jpg",
+   "term": "青岩古镇",
+   "w": 1704,
+   "h": 1280,
+   "license": "CC BY-SA 4.0",
+   "artist": "FN-082",
+   "page": "https://commons.wikimedia.org/wiki/File:%E9%9D%92%E5%B2%A9%E5%8F%A4%E9%95%87,_%E8%B4%B5%E5%B7%9E_202403.jpg",
+   "file": "青岩古镇景区.jpg",
+   "bytes": 261318
+  },
+  {
+   "name": "龙宫景区",
+   "title": "File:贵州安顺龙宫景区一湖.jpg",
+   "term": "龙宫景区",
+   "w": 6486,
+   "h": 4324,
+   "license": "CC BY-SA 4.0",
+   "artist": "Jayden Chao",
+   "page": "https://commons.wikimedia.org/wiki/File:%E8%B4%B5%E5%B7%9E%E5%AE%89%E9%A1%BA%E9%BE%99%E5%AE%AB%E6%99%AF%E5%8C%BA%E4%B8%80%E6%B9%96.jpg",
+   "file": "龙宫景区.jpg",
+   "bytes": 203099
+  },
+  {
+   "name": "黄果树瀑布景区",
+   "title": "File:Huangguoshu Waterfall - Pixabay.jpg",
+   "term": "黄果树瀑布景区",
+   "w": 6000,
+   "h": 4000,
+   "license": "CC0",
+   "artist": "Robinliu",
+   "page": "https://commons.wikimedia.org/wiki/File:Huangguoshu_Waterfall_-_Pixabay.jpg",
+   "file": "黄果树瀑布景区.jpg",
+   "bytes": 121830
+  }
+ ],
+ "skipped": [
+  {
+   "name": "赤水丹霞旅游区",
+   "reason": "无候选"
+  },
+  {
+   "name": "樟江景区",
+   "reason": "无候选"
+  },
+  {
+   "name": "百里杜鹃景区",
+   "reason": "无候选"
+  }
+ ]
+}

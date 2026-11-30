@@ -1,0 +1,148 @@
+{
+ "prov": "340000",
+ "updatedAt": 1795681956796,
+ "selected": [
+  {
+   "name": "琅琊山景区",
+   "title": "File:琅琊山景区大门.jpg",
+   "term": "琅琊山景区",
+   "w": 5315,
+   "h": 3538,
+   "license": "CC BY-SA 4.0",
+   "artist": "三猎",
+   "page": "https://commons.wikimedia.org/wiki/File:%E7%90%85%E7%90%8A%E5%B1%B1%E6%99%AF%E5%8C%BA%E5%A4%A7%E9%97%A8.jpg",
+   "file": "琅琊山景区.jpg",
+   "bytes": 199293
+  },
+  {
+   "name": "方特旅游区",
+   "title": "File:华强方特新总部大楼.jpg",
+   "term": "方特",
+   "w": 3000,
+   "h": 4000,
+   "license": "CC BY-SA 4.0",
+   "artist": "Lhzss8",
+   "page": "https://commons.wikimedia.org/wiki/File:%E5%8D%8E%E5%BC%BA%E6%96%B9%E7%89%B9%E6%96%B0%E6%80%BB%E9%83%A8%E5%A4%A7%E6%A5%BC.jpg",
+   "file": "方特旅游区.jpg",
+   "bytes": 255135
+  },
+  {
+   "name": "三河古镇景区",
+   "title": "File:三河古镇 - panoramio.jpg",
+   "term": "三河古镇",
+   "w": 2048,
+   "h": 1536,
+   "license": "CC BY-SA 3.0",
+   "artist": "JtWang",
+   "page": "https://commons.wikimedia.org/wiki/File:%E4%B8%89%E6%B2%B3%E5%8F%A4%E9%95%87_-_panoramio.jpg",
+   "file": "三河古镇景区.jpg",
+   "bytes": 162231
+  },
+  {
+   "name": "古徽州文化旅游区",
+   "title": "File:古徽州风光 - panoramio.jpg",
+   "term": "古徽州",
+   "w": 2736,
+   "h": 1824,
+   "license": "CC BY 3.0",
+   "artist": "江上清风1961",
+   "page": "https://commons.wikimedia.org/wiki/File:%E5%8F%A4%E5%BE%BD%E5%B7%9E%E9%A3%8E%E5%85%89_-_panoramio.jpg",
+   "file": "古徽州文化旅游区.jpg",
+   "bytes": 89464
+  },
+  {
+   "name": "八里河风景区",
+   "title": "File:西八里河 - panoramio.jpg",
+   "term": "八里河",
+   "w": 1600,
+   "h": 1200,
+   "license": "CC BY-SA 3.0",
+   "artist": "kung.jon",
+   "page": "https://commons.wikimedia.org/wiki/File:%E8%A5%BF%E5%85%AB%E9%87%8C%E6%B2%B3_-_panoramio.jpg",
+   "file": "八里河风景区.jpg",
+   "bytes": 225898
+  },
+  {
+   "name": "龙川景区",
+   "title": "File:龙川龙母镇越野穿越20150301 - panoramio.jpg",
+   "term": "龙川",
+   "w": 1280,
+   "h": 960,
+   "license": "CC BY 3.0",
+   "artist": "Qiu Mao",
+   "page": "https://commons.wikimedia.org/wiki/File:%E9%BE%99%E5%B7%9D%E9%BE%99%E6%AF%8D%E9%95%87%E8%B6%8A%E9%87%8E%E7%A9%BF%E8%B6%8A20150301_-_panoramio.jpg",
+   "file": "龙川景区.jpg",
+   "bytes": 191682
+  },
+  {
+   "name": "天堂寨旅游景区",
+   "title": "File:天堂寨站.jpg",
+   "term": "天堂寨",
+   "w": 2048,
+   "h": 1360,
+   "license": "CC BY-SA 4.0",
+   "artist": "Nihongarden",
+   "page": "https://commons.wikimedia.org/wiki/File:%E5%A4%A9%E5%A0%82%E5%AF%A8%E7%AB%99.jpg",
+   "file": "天堂寨旅游景区.jpg",
+   "bytes": 144341
+  },
+  {
+   "name": "皖南古村落－西递宏村",
+   "title": "File:South Lake of Hongcun 20141110.JPG",
+   "term": "皖南古村落－西递宏村",
+   "w": 2560,
+   "h": 1600,
+   "license": "CC BY-SA 4.0",
+   "artist": "颐园新居",
+   "page": "https://commons.wikimedia.org/wiki/File:South_Lake_of_Hongcun_20141110.JPG",
+   "file": "皖南古村落_西递宏村.jpg",
+   "bytes": 149342
+  },
+  {
+   "name": "天柱山风景区",
+   "title": "File:安徽省安庆市天柱山机场 - panoramio.jpg",
+   "term": "天柱山",
+   "w": 3648,
+   "h": 2736,
+   "license": "CC BY 3.0",
+   "artist": "y-yoshiike",
+   "page": "https://commons.wikimedia.org/wiki/File:%E5%AE%89%E5%BE%BD%E7%9C%81%E5%AE%89%E5%BA%86%E5%B8%82%E5%A4%A9%E6%9F%B1%E5%B1%B1%E6%9C%BA%E5%9C%BA_-_panoramio.jpg",
+   "file": "天柱山风景区.jpg",
+   "bytes": 83315
+  },
+  {
+   "name": "九华山风景区",
+   "title": "File:九华山站文化墙20220115 01.jpg",
+   "term": "九华山",
+   "w": 8000,
+   "h": 6000,
+   "license": "CC BY-SA 4.0",
+   "artist": "西安兵马俑",
+   "page": "https://commons.wikimedia.org/wiki/File:%E4%B9%9D%E5%8D%8E%E5%B1%B1%E7%AB%99%E6%96%87%E5%8C%96%E5%A2%9920220115_01.jpg",
+   "file": "九华山风景区.jpg",
+   "bytes": 241454
+  },
+  {
+   "name": "黄山风景区",
+   "title": "File:安徽省黄山市黄山区太平湖风景 - panoramio.jpg",
+   "term": "黄山风景区",
+   "w": 2592,
+   "h": 1944,
+   "license": "CC BY-SA 3.0",
+   "artist": "luchangjiang~鲁昌江",
+   "page": "https://commons.wikimedia.org/wiki/File:%E5%AE%89%E5%BE%BD%E7%9C%81%E9%BB%84%E5%B1%B1%E5%B8%82%E9%BB%84%E5%B1%B1%E5%8C%BA%E5%A4%AA%E5%B9%B3%E6%B9%96%E9%A3%8E%E6%99%AF_-_panoramio.jpg",
+   "file": "黄山风景区.jpg",
+   "bytes": 202325
+  }
+ ],
+ "skipped": [
+  {
+   "name": "长江采石矶文化生态旅游区",
+   "reason": "无候选"
+  },
+  {
+   "name": "万佛湖风景区",
+   "reason": "无候选"
+  }
+ ]
+}

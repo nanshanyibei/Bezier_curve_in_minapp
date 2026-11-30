@@ -64,7 +64,7 @@
       },
       {
         "pagePath": "pages/assistant/assistant",
-        "text": "对话",
+        "text": "Agent",
         "iconPath": "assets/tab/chat.png",
         "selectedIconPath": "assets/tab/chat-active.png"
       },

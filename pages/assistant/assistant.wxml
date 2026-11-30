@@ -1,85 +1,40 @@
 <view class="app">
 
-  <!-- 顶栏 -->
   <view class="topbar">
-    <view class="text-dim">{{hasKey ? '旅行助手 · 本机 Key' : '旅行助手 · 云端代理'}}</view>
+    <view class="text-dim">Agent · Hermes 云托管</view>
     <view class="topbar-btns">
-      <text class="topbar-btn" bindtap="onClear">清空</text>
+      <text class="topbar-btn" bindtap="onReset">新会话</text>
     </view>
   </view>
 
-  <!-- 消息列表 -->
   <scroll-view class="messages" scroll-y scroll-into-view="{{scrollInto}}" scroll-with-animation>
     <view wx:if="{{!messages.length}}" class="empty">
-      <view class="empty-title">旅行助手</view>
-      <view class="empty-desc text-dim">查景点 · 看足迹 · 配穿搭 · 写日记</view>
+      <view class="empty-title">Hermes Agent</view>
+      <view class="empty-desc text-dim">自进化智能体 · 会用工具 · 记得你 · 云端 7x24 在线</view>
       <view class="sug-row">
-        <view class="sug" wx:for="{{suggestions}}" wx:key="*this"
-              data-text="{{item}}" bindtap="onSuggestionTap">{{item}}</view>
+        <view class="sug" wx:for="{{suggestions}}"
+              wx:key="*this" data-text="{{item}}" bindtap="onSuggestionTap">{{item}}</view>
       </view>
+      <view class="empty-tip text-dim">首次调用可能冷启动较慢（约 30s），耐心等一下</view>
     </view>
 
-    <view wx:for="{{messages}}" wx:for-index="mi" wx:key="id" id="{{item.id}}"
+    <view wx:for="{{messages}}" wx:key="id" id="{{item.id}}"
           class="msg {{item.role === 'user' ? 'msg-user' : 'msg-ai'}}">
       <view class="bubble {{item.role === 'user' ? 'bubble-user' : 'bubble-ai'}}">
-        <!-- 工具调用步骤 -->
-        <view wx:if="{{item.steps.length}}" class="steps">
-          <view wx:for="{{item.steps}}" wx:for-item="step" wx:for-index="si" wx:key="id" class="step">
-            <view class="step-head">
-              <view class="step-dot {{step.status}}" />
-              <text class="step-label">{{step.label}}</text>
-              <text class="step-state text-dim">{{step.stateText}}</text>
-            </view>
-            <view wx:if="{{step.summary}}" class="step-summary">{{step.summary}}</view>
-
-            <!-- 写操作：先出草稿，用户确认后落库 -->
-            <view wx:if="{{step.confirm && !step.confirm.saved && !step.confirm.dismissed}}" class="confirm">
-              <view class="confirm-title">{{step.confirm.existing ? '当天已有日记，保存将覆盖' : '日记草稿'}}</view>
-              <view class="confirm-text">{{step.confirm.preview}}</view>
-              <view class="confirm-btns">
-                <view class="confirm-btn ghost" data-mi="{{mi}}" data-si="{{si}}" bindtap="onDismissStep">取消</view>
-                <view class="confirm-btn primary" data-mi="{{mi}}" data-si="{{si}}" bindtap="onConfirmSave">保存到日记</view>
-              </view>
-            </view>
-          </view>
-        </view>
-
-        <!-- 思考过程 -->
-        <view wx:if="{{item.thinking}}" class="think">
-          <view class="think-head" bindtap="toggleThink" data-i="{{mi}}">
-            思考过程 · {{item.thinking.length}} 字 · {{item.thinkOpen ? '收起 ▴' : '展开 ▾'}}
-          </view>
-          <view wx:if="{{item.thinkOpen}}" class="think-body">{{item.thinking}}</view>
-        </view>
-
-        <!-- 正文：用户消息保持原文，AI 回复按 markdown 渲染 -->
-        <text wx:if="{{item.role === 'user'}}" user-select class="content">{{item.content}}</text>
-        <rich-text wx:else user-select class="content content-md" nodes="{{item.nodes}}" />
-
-        <!-- 等待首字（有工具步骤时不显示，步骤本身就在提示进度） -->
-        <view wx:if="{{item.streaming && !item.content && !item.steps.length}}" class="dots"><view/><view/><view/></view>
-
-        <!-- 流式光标 -->
-        <view wx:if="{{item.streaming && item.content}}" class="caret" />
-
-        <!-- 元信息 -->
-        <view wx:if="{{!item.streaming && item.role === 'assistant'}}" class="meta text-dim">
-          用时 {{item.elapsedText}}
-        </view>
+        <text>{{item.content}}</text>
+        <view wx:if="{{item.elapsedText}}" class="elapsed text-dim">{{item.elapsedText}}</view>
       </view>
     </view>
+
+    <view wx:if="{{busy}}" class="typing text-dim">Hermes 思考中…（工具链可能要跑一会）</view>
     <view id="anchor-bottom" class="anchor" />
   </scroll-view>
 
-  <!-- 输入栏 -->
-  <view class="composer">
-    <textarea class="input" value="{{input}}" bindinput="onInput"
-              confirm-type="send" bindconfirm="onSend"
-              show-confirm-bar="{{false}}"
-              auto-height maxlength="-1" adjust-position
-              placeholder="问点什么，或让我帮你查/写"
-              disabled="{{busy}}" />
-    <button wx:if="{{busy}}" class="btn-danger stop-btn" bindtap="stop">停止</button>
-    <button wx:else class="btn send-btn" disabled="{{!canSend}}" bindtap="onSend">发送</button>
+  <view class="inputbar">
+    <input class="input" value="{{input}}" placeholder="问 Agent 点什么…"
+           confirm-type="send" bindinput="onInput" bindconfirm="onSend"
+           disabled="{{busy}}" />
+    <view class="send {{canSend ? 'send-on' : ''}}" bindtap="onSend">发送</view>
   </view>
+
 </view>

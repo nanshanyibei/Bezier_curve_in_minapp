@@ -1,0 +1,99 @@
+{
+ "prov": "410000",
+ "updatedAt": 1795681973528,
+ "selected": [
+  {
+   "name": "太昊伏羲陵文化旅游区",
+   "skip": true,
+   "reason": "已有图"
+  },
+  {
+   "name": "鸡公山景区",
+   "skip": true,
+   "reason": "已有图"
+  },
+  {
+   "name": "八里沟景区",
+   "title": "File:Alley in Kangjiagou (20170323134041).jpg",
+   "term": "八里沟",
+   "w": 3264,
+   "h": 2278,
+   "license": "CC BY-SA 4.0",
+   "artist": "N509FZ",
+   "page": "https://commons.wikimedia.org/wiki/File:Alley_in_Kangjiagou_(20170323134041).jpg",
+   "file": "八里沟景区.jpg",
+   "bytes": 180515
+  },
+  {
+   "name": "红旗渠－太行大峡谷旅游景区",
+   "skip": true,
+   "reason": "已有图"
+  },
+  {
+   "name": "嵖岈山旅游景区",
+   "skip": true,
+   "reason": "已有图"
+  },
+  {
+   "name": "西峡恐龙遗迹园-伏牛山-老界岭旅游区",
+   "skip": true,
+   "reason": "已有图"
+  },
+  {
+   "name": "龙潭大峡谷景区",
+   "skip": true,
+   "reason": "已有图"
+  },
+  {
+   "name": "老君山－鸡冠洞旅游区",
+   "skip": true,
+   "reason": "已有图"
+  },
+  {
+   "name": "尧山－中原大佛景区",
+   "skip": true,
+   "reason": "已有图"
+  },
+  {
+   "name": "清明上河园景区",
+   "skip": true,
+   "reason": "已有图"
+  },
+  {
+   "name": "嵩山少林景区",
+   "skip": true,
+   "reason": "已有图"
+  },
+  {
+   "name": "宝泉旅游区",
+   "skip": true,
+   "reason": "已有图"
+  },
+  {
+   "name": "芒砀山汉文化旅游景区",
+   "skip": true,
+   "reason": "已有图"
+  },
+  {
+   "name": "白云山景区",
+   "skip": true,
+   "reason": "已有图"
+  },
+  {
+   "name": "殷墟景区",
+   "skip": true,
+   "reason": "已有图"
+  },
+  {
+   "name": "云台山－神农山－青天河风景区",
+   "skip": true,
+   "reason": "已有图"
+  },
+  {
+   "name": "龙门石窟景区",
+   "skip": true,
+   "reason": "已有图"
+  }
+ ],
+ "skipped": []
+}

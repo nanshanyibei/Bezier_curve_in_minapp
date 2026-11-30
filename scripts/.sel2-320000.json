@@ -1,0 +1,24 @@
+{
+ "prov": "320000",
+ "updatedAt": 1795769432051,
+ "selected": [
+  {
+   "name": "濠河风景区",
+   "title": "Hao_River_in_The_Evening.JPG",
+   "term": "Hao_River_in_The_Evening.JPG",
+   "w": 3264,
+   "h": 2448,
+   "license": "CC BY-SA 3.0",
+   "artist": "大眼夹",
+   "page": "https://commons.wikimedia.org/wiki/File:Hao_River_in_The_Evening.JPG",
+   "file": "濠河风景区.jpg",
+   "bytes": 151356
+  }
+ ],
+ "skipped": [
+  {
+   "name": "中华麋鹿园景区",
+   "reason": "选图不符已剔除"
+  }
+ ]
+}

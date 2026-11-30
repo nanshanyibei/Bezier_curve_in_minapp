@@ -1,0 +1,72 @@
+{
+ "prov": "610000",
+ "updatedAt": 1795682558240,
+ "selected": [
+  {
+   "name": "延川黄河乾坤湾景区",
+   "skip": true,
+   "reason": "已有图"
+  },
+  {
+   "name": "大明宫旅游景区",
+   "skip": true,
+   "reason": "已有图"
+  },
+  {
+   "name": "延安革命纪念地景区",
+   "skip": true,
+   "reason": "已有图"
+  },
+  {
+   "name": "城墙·碑林历史文化景区",
+   "skip": true,
+   "reason": "已有图"
+  },
+  {
+   "name": "华山风景区",
+   "skip": true,
+   "reason": "已有图"
+  },
+  {
+   "name": "大雁塔－大唐芙蓉园景区",
+   "skip": true,
+   "reason": "已有图"
+  },
+  {
+   "name": "黄帝陵景区",
+   "skip": true,
+   "reason": "已有图"
+  },
+  {
+   "name": "华清宫景区",
+   "skip": true,
+   "reason": "已有图"
+  },
+  {
+   "name": "秦始皇帝陵博物院景区",
+   "skip": true,
+   "reason": "已有图"
+  },
+  {
+   "name": "乾陵景区",
+   "skip": true,
+   "reason": "已有图"
+  },
+  {
+   "name": "太白山旅游景区",
+   "skip": true,
+   "reason": "已有图"
+  },
+  {
+   "name": "法门文化景区",
+   "skip": true,
+   "reason": "已有图"
+  }
+ ],
+ "skipped": [
+  {
+   "name": "金丝峡景区",
+   "reason": "无候选"
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "prov": "220000",
+ "updatedAt": 1795681630749,
+ "selected": [
+  {
+   "name": "长影世纪城景区",
+   "title": "File:长影世纪城轻轨站 - panoramio.jpg",
+   "term": "长影世纪城",
+   "w": 1600,
+   "h": 1200,
+   "license": "CC BY-SA 3.0",
+   "artist": "plump",
+   "page": "https://commons.wikimedia.org/wiki/File:%E9%95%BF%E5%BD%B1%E4%B8%96%E7%BA%AA%E5%9F%8E%E8%BD%BB%E8%BD%A8%E7%AB%99_-_panoramio.jpg",
+   "file": "长影世纪城景区.jpg",
+   "bytes": 119256
+  },
+  {
+   "name": "净月潭景区",
+   "title": "File:净月潭 jing yue tan - panoramio.jpg",
+   "term": "净月潭",
+   "w": 2200,
+   "h": 1238,
+   "license": "CC BY-SA 3.0",
+   "artist": "wanghongliu",
+   "page": "https://commons.wikimedia.org/wiki/File:%E5%87%80%E6%9C%88%E6%BD%AD_jing_yue_tan_-_panoramio.jpg",
+   "file": "净月潭景区.jpg",
+   "bytes": 206437
+  },
+  {
+   "name": "长白山景区",
+   "title": "File:长白山机场外景.jpg",
+   "term": "长白山",
+   "w": 5312,
+   "h": 2988,
+   "license": "CC BY-SA 4.0",
+   "artist": "Antigng",
+   "page": "https://commons.wikimedia.org/wiki/File:%E9%95%BF%E7%99%BD%E5%B1%B1%E6%9C%BA%E5%9C%BA%E5%A4%96%E6%99%AF.jpg",
+   "file": "长白山景区.jpg",
+   "bytes": 93348
+  },
+  {
+   "name": "世界雕塑公园景区",
+   "title": "File:Changchun World Sculpture Park.jpg",
+   "term": "世界雕塑公园",
+   "w": 4160,
+   "h": 3120,
+   "license": "CC BY-SA 4.0",
+   "artist": "Air7538",
+   "page": "https://commons.wikimedia.org/wiki/File:Changchun_World_Sculpture_Park.jpg",
+   "file": "世界雕塑公园景区.jpg",
+   "bytes": 150380
+  }
+ ],
+ "skipped": [
+  {
+   "name": "大安嫩江湾旅游区",
+   "reason": "无候选"
+  },
+  {
+   "name": "前郭查干湖景区",
+   "reason": "无候选"
+  },
+  {
+   "name": "高句丽文物古迹旅游景区",
+   "reason": "无候选"
+  },
+  {
+   "name": "六鼎山文化旅游区",
+   "reason": "无候选"
+  },
+  {
+   "name": "伪满皇宫博物馆",
+   "reason": "无候选"
+  }
+ ]
+}

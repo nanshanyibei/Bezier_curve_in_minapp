@@ -1,0 +1,120 @@
+{
+ "prov": "500000",
+ "updatedAt": 1795682639178,
+ "selected": [
+  {
+   "name": "白帝城·瞿塘峡景区",
+   "title": "File:白帝城·瞿塘峡景区标牌.jpg",
+   "term": "白帝城·瞿塘峡景区",
+   "w": 6000,
+   "h": 4000,
+   "license": "CC BY-SA 4.0",
+   "artist": "Liuxingy",
+   "page": "https://commons.wikimedia.org/wiki/File:%E7%99%BD%E5%B8%9D%E5%9F%8E%C2%B7%E7%9E%BF%E5%A1%98%E5%B3%A1%E6%99%AF%E5%8C%BA%E6%A0%87%E7%89%8C.jpg",
+   "file": "白帝城·瞿塘峡景区.jpg",
+   "bytes": 205239
+  },
+  {
+   "name": "喀斯特旅游区",
+   "title": "File:Green karst peaks seen from the top of Mount Nam Xay a sunny morning with fog Vang Vieng Laos.jpg",
+   "term": "喀斯特",
+   "w": 6720,
+   "h": 4480,
+   "license": "CC BY-SA 4.0",
+   "artist": "Basile Morin",
+   "page": "https://commons.wikimedia.org/wiki/File:Green_karst_peaks_seen_from_the_top_of_Mount_Nam_Xay_a_sunny_morning_with_fog_Vang_Vieng_Laos.jpg",
+   "file": "喀斯特旅游区.jpg",
+   "bytes": 180381
+  },
+  {
+   "name": "小三峡－小小三峡旅游区",
+   "title": "File:重庆 三峡-小三峡 - panoramio.jpg",
+   "term": "小三峡",
+   "w": 2848,
+   "h": 2136,
+   "license": "CC BY-SA 3.0",
+   "artist": "Nyx Ning",
+   "page": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E5%BA%86_%E4%B8%89%E5%B3%A1-%E5%B0%8F%E4%B8%89%E5%B3%A1_-_panoramio.jpg",
+   "file": "小三峡_小小三峡旅游区.jpg",
+   "bytes": 88778
+  },
+  {
+   "name": "大足石刻景区",
+   "title": "File:大足石刻.JPG",
+   "term": "大足石刻",
+   "w": 2353,
+   "h": 1558,
+   "license": "CC BY-SA 3.0",
+   "artist": "Gisling",
+   "page": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E8%B6%B3%E7%9F%B3%E5%88%BB.JPG",
+   "file": "大足石刻景区.jpg",
+   "bytes": 216282
+  },
+  {
+   "name": "龙缸景区",
+   "title": "File:Yuan Green Glazed Jar (33549984711).jpg",
+   "term": "龙缸",
+   "w": 5184,
+   "h": 3456,
+   "license": "CC0",
+   "artist": "Gary Todd from Xinzheng, China",
+   "page": "https://commons.wikimedia.org/wiki/File:Yuan_Green_Glazed_Jar_(33549984711).jpg",
+   "file": "龙缸景区.jpg",
+   "bytes": 93594
+  },
+  {
+   "name": "四面山景区",
+   "title": "File:The Great Red Sea in Simian Mountain,Jiangjin,Chongqing.JPG",
+   "term": "四面山",
+   "w": 2272,
+   "h": 1520,
+   "license": "CC BY-SA 3.0",
+   "artist": "Chen Hualin",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Great_Red_Sea_in_Simian_Mountain,Jiangjin,Chongqing.JPG",
+   "file": "四面山景区.jpg",
+   "bytes": 119642
+  },
+  {
+   "name": "金佛山景区",
+   "title": "File:金佛山之棧道.jpg",
+   "term": "金佛山",
+   "w": 1457,
+   "h": 747,
+   "license": "Public domain",
+   "artist": "美麗的四川 戴克明 《美術生活》 1935年[ 第11期 ，29-30頁]",
+   "page": "https://commons.wikimedia.org/wiki/File:%E9%87%91%E4%BD%9B%E5%B1%B1%E4%B9%8B%E6%A3%A7%E9%81%93.jpg",
+   "file": "金佛山景区.jpg",
+   "bytes": 88252
+  },
+  {
+   "name": "桃花源旅游景区",
+   "title": "File:印章 桃花源里人家.jpg",
+   "term": "桃花源",
+   "w": 814,
+   "h": 1004,
+   "license": "Public domain",
+   "artist": "",
+   "page": "https://commons.wikimedia.org/wiki/File:%E5%8D%B0%E7%AB%A0_%E6%A1%83%E8%8A%B1%E6%BA%90%E9%87%8C%E4%BA%BA%E5%AE%B6.jpg",
+   "file": "桃花源旅游景区.jpg",
+   "bytes": 129379
+  }
+ ],
+ "skipped": [
+  {
+   "name": "武陵山大裂谷景区",
+   "reason": "无候选"
+  },
+  {
+   "name": "濯水景区",
+   "reason": "无候选"
+  },
+  {
+   "name": "阿依河景区",
+   "reason": "无候选"
+  },
+  {
+   "name": "万盛黑山谷-龙鳞石海风景区",
+   "reason": "无候选"
+  }
+ ]
+}

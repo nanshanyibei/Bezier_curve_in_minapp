@@ -42,7 +42,8 @@ function initCloud() {
 }
 
 function db() {
-  return wx.cloud.database();
+  // 显式指定环境：页面侧 wx.cloud.init 换 env 后默认环境会被覆盖，这里钉死
+  return wx.cloud.database({ env: config.WX_CLOUD_ENV });
 }
 
 /** 兼容旧导出 cloudReady()：原语义是网关可用即 true */
@@ -67,7 +68,7 @@ function ready() {
       resolve(null);
       return;
     }
-    wx.cloud.callFunction({ name: 'whoami' })
+    wx.cloud.callFunction({ name: 'whoami', config: { env: config.WX_CLOUD_ENV } })
       .then((r) => {
         const res = r && r.result;
         if (res && res.openid) {
@@ -344,6 +345,7 @@ function uploadImage(localPath, ext) {
   const cloudPath = 'photos/' + Date.now().toString(36) + '_' +
     Math.random().toString(36).slice(2, 8) + '.' + e;
   return wx.cloud.uploadFile({
+    env: config.WX_CLOUD_ENV,
     cloudPath: cloudPath,
     filePath: localPath
   }).then((r) => (r && r.fileID ? { fileID: r.fileID } : null))
@@ -357,7 +359,7 @@ function uploadImage(localPath, ext) {
 function getFileUrls(fileIDs) {
   const ids = (fileIDs || []).filter(Boolean);
   if (!ids.length || !envConfigured()) return Promise.resolve({});
-  return wx.cloud.getTempFileURL({ fileList: ids }).then((r) => {
+  return wx.cloud.getTempFileURL({ env: config.WX_CLOUD_ENV, fileList: ids }).then((r) => {
     const map = {};
     ((r && r.fileList) || []).forEach((it) => {
       if (it && it.fileID && it.tempFileURL) map[it.fileID] = it.tempFileURL;
@@ -373,7 +375,7 @@ function getFileUrls(fileIDs) {
 function deleteFiles(fileIDs) {
   const ids = (fileIDs || []).filter(Boolean);
   if (!ids.length || !envConfigured()) return Promise.resolve(false);
-  return wx.cloud.deleteFile({ fileList: ids }).then(() => true)
+  return wx.cloud.deleteFile({ env: config.WX_CLOUD_ENV, fileList: ids }).then(() => true)
     .catch((err) => {
       console.error('[cb] 删文件失败:', (err && err.errMsg) || err);
       return false;
@@ -440,6 +442,7 @@ function genAttractions(adcode, regionName, parentName, apiKey) {
   return ready().then(() => {
     if (!envConfigured()) return Promise.reject(new Error('未配置云开发环境'));
     return wx.cloud.callFunction({
+      config: { env: config.WX_CLOUD_ENV },
       name: 'genAttraction',
       data: {
         adcode: adcode,

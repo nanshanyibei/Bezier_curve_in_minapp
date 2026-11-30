@@ -1,0 +1,120 @@
+{
+ "prov": "140000",
+ "updatedAt": 1795681681202,
+ "selected": [
+  {
+   "name": "黄河壶口瀑布旅游区",
+   "title": "File:山西 黄河壶口 - panoramio.jpg",
+   "term": "黄河壶口",
+   "w": 4352,
+   "h": 2448,
+   "license": "CC BY-SA 3.0",
+   "artist": "Nyx Ning",
+   "page": "https://commons.wikimedia.org/wiki/File:%E5%B1%B1%E8%A5%BF_%E9%BB%84%E6%B2%B3%E5%A3%B6%E5%8F%A3_-_panoramio.jpg",
+   "file": "黄河壶口瀑布旅游区.jpg",
+   "bytes": 124162
+  },
+  {
+   "name": "平遥古城景区",
+   "title": "File:平遥古城 - panoramio (2).jpg",
+   "term": "平遥古城",
+   "w": 4608,
+   "h": 3072,
+   "license": "CC BY 3.0",
+   "artist": "guan",
+   "page": "https://commons.wikimedia.org/wiki/File:%E5%B9%B3%E9%81%A5%E5%8F%A4%E5%9F%8E_-_panoramio_(2).jpg",
+   "file": "平遥古城景区.jpg",
+   "bytes": 139178
+  },
+  {
+   "name": "乔家大院景区",
+   "title": "File:乔家大院.jpg",
+   "term": "乔家大院",
+   "w": 3648,
+   "h": 2736,
+   "license": "CC BY-SA 4.0",
+   "artist": "螺钉",
+   "page": "https://commons.wikimedia.org/wiki/File:%E4%B9%94%E5%AE%B6%E5%A4%A7%E9%99%A2.jpg",
+   "file": "乔家大院景区.jpg",
+   "bytes": 139007
+  },
+  {
+   "name": "皇城相府生态文化旅游区",
+   "title": "File:晋城皇城相府 - panoramio.jpg",
+   "term": "皇城相府",
+   "w": 5472,
+   "h": 3648,
+   "license": "CC BY 3.0",
+   "artist": "江上清风1961",
+   "page": "https://commons.wikimedia.org/wiki/File:%E6%99%8B%E5%9F%8E%E7%9A%87%E5%9F%8E%E7%9B%B8%E5%BA%9C_-_panoramio.jpg",
+   "file": "皇城相府生态文化旅游区.jpg",
+   "bytes": 189213
+  },
+  {
+   "name": "五台山风景名胜区",
+   "title": "File:五台山东台远眺.jpg",
+   "term": "五台山风景名胜区",
+   "w": 3648,
+   "h": 2736,
+   "license": "CC BY-SA 4.0",
+   "artist": "螺钉",
+   "page": "https://commons.wikimedia.org/wiki/File:%E4%BA%94%E5%8F%B0%E5%B1%B1%E4%B8%9C%E5%8F%B0%E8%BF%9C%E7%9C%BA.jpg",
+   "file": "五台山风景名胜区.jpg",
+   "bytes": 112212
+  },
+  {
+   "name": "云冈石窟景区",
+   "title": "File:Yungang Grottoes 2008.jpg",
+   "term": "云冈石窟",
+   "w": 1500,
+   "h": 1125,
+   "license": "Public domain",
+   "artist": "Mirinda K.",
+   "page": "https://commons.wikimedia.org/wiki/File:Yungang_Grottoes_2008.jpg",
+   "file": "云冈石窟景区.jpg",
+   "bytes": 203475
+  },
+  {
+   "name": "雁门关景区",
+   "title": "File:雁门关附近的长城 great wall - panoramio.jpg",
+   "term": "雁门关",
+   "w": 1280,
+   "h": 960,
+   "license": "CC BY-SA 3.0",
+   "artist": "wanghongliu",
+   "page": "https://commons.wikimedia.org/wiki/File:%E9%9B%81%E9%97%A8%E5%85%B3%E9%99%84%E8%BF%91%E7%9A%84%E9%95%BF%E5%9F%8E_great_wall_-_panoramio.jpg",
+   "file": "雁门关景区.jpg",
+   "bytes": 100178
+  },
+  {
+   "name": "绵山风景区",
+   "title": "File:Mianshan.jpg",
+   "term": "绵山",
+   "w": 3629,
+   "h": 2411,
+   "license": "CC BY-SA 3.0",
+   "artist": "severin.stalder",
+   "page": "https://commons.wikimedia.org/wiki/File:Mianshan.jpg",
+   "file": "绵山风景区.jpg",
+   "bytes": 206658
+  }
+ ],
+ "skipped": [
+  {
+   "name": "晋祠天龙山景区",
+   "reason": "无候选"
+  },
+  {
+   "name": "云丘山景区",
+   "reason": "无候选"
+  },
+  {
+   "name": "太行山大峡谷八泉峡景区",
+   "reason": "无候选"
+  },
+  {
+   "name": "洪洞大槐树寻根祭祖园旅游景区",
+   "reason": "无候选"
+  }
+ ]
+}

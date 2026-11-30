@@ -1,0 +1,76 @@
+{
+ "prov": "460000",
+ "updatedAt": 1795682236811,
+ "selected": [
+  {
+   "name": "蜈支洲岛旅游区",
+   "title": "File:蜈支洲岛鱼 - panoramio.jpg",
+   "term": "蜈支洲岛",
+   "w": 1440,
+   "h": 1080,
+   "license": "CC BY-SA 3.0",
+   "artist": "zhanyoun",
+   "page": "https://commons.wikimedia.org/wiki/File:%E8%9C%88%E6%94%AF%E6%B4%B2%E5%B2%9B%E9%B1%BC_-_panoramio.jpg",
+   "file": "蜈支洲岛旅游区.jpg",
+   "bytes": 160941
+  },
+  {
+   "name": "分界洲岛旅游区",
+   "title": "File:分界洲岛风光 - panoramio (7).jpg",
+   "term": "分界洲岛",
+   "w": 5472,
+   "h": 3648,
+   "license": "CC BY 3.0",
+   "artist": "江上清风1961",
+   "page": "https://commons.wikimedia.org/wiki/File:%E5%88%86%E7%95%8C%E6%B4%B2%E5%B2%9B%E9%A3%8E%E5%85%89_-_panoramio_(7).jpg",
+   "file": "分界洲岛旅游区.jpg",
+   "bytes": 87744
+  },
+  {
+   "name": "呀诺达雨林文化旅游区",
+   "title": "File:呀诺达雨林文化旅游区 - panoramio.jpg",
+   "term": "呀诺达雨林文化旅游区",
+   "w": 9880,
+   "h": 925,
+   "license": "CC BY-SA 3.0",
+   "artist": "caoyadong",
+   "page": "https://commons.wikimedia.org/wiki/File:%E5%91%80%E8%AF%BA%E8%BE%BE%E9%9B%A8%E6%9E%97%E6%96%87%E5%8C%96%E6%97%85%E6%B8%B8%E5%8C%BA_-_panoramio.jpg",
+   "file": "呀诺达雨林文化旅游区.jpg",
+   "bytes": 33840
+  },
+  {
+   "name": "南山大小洞天旅游区",
+   "title": "File:歌川国芳による浮世絵「「水滸伝豪傑百八人 地☆星七十二員 八枚内」」 Meng Kang.jpg",
+   "term": "南山大小",
+   "w": 735,
+   "h": 981,
+   "license": "Public domain",
+   "artist": "Utagawa Kuniyoshi",
+   "page": "https://commons.wikimedia.org/wiki/File:%E6%AD%8C%E5%B7%9D%E5%9B%BD%E8%8A%B3%E3%81%AB%E3%82%88%E3%82%8B%E6%B5%AE%E4%B8%96%E7%B5%B5%E3%80%8C%E3%80%8C%E6%B0%B4%E6%BB%B8%E4%BC%9D%E8%B1%AA%E5%82%91%E7%99%BE%E5%85%AB%E4%BA%BA_%E5%9C%B0%E2%98%86%E6%98%9F%E4%B8%83%E5%8D%81%E4%BA%8C%E5%93%A1_%E5%85%AB%E6%9E%9A%E5%86%85%E3%80%8D%E3%80%8D_Meng_Kang.jpg",
+   "file": "南山大小洞天旅游区.jpg",
+   "bytes": 173906
+  },
+  {
+   "name": "南山文化旅游区",
+   "title": "File:Nanshan Temple entrance.JPG",
+   "term": "南山文化旅游区",
+   "w": 1721,
+   "h": 1213,
+   "license": "CC BY-SA 3.0",
+   "artist": "Jazon88",
+   "page": "https://commons.wikimedia.org/wiki/File:Nanshan_Temple_entrance.JPG",
+   "file": "南山文化旅游区.jpg",
+   "bytes": 119594
+  }
+ ],
+ "skipped": [
+  {
+   "name": "天涯海角游览区",
+   "reason": "无候选"
+  },
+  {
+   "name": "海南槟榔谷黎苗文化旅游区",
+   "reason": "无候选"
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "prov": "230000",
+ "updatedAt": 1795681767115,
+ "selected": [
+  {
+   "name": "虎头旅游景区",
+   "title": "File:虎头镇虎头山.jpg",
+   "term": "虎头",
+   "w": 4000,
+   "h": 3000,
+   "license": "CC0",
+   "artist": "호고호",
+   "page": "https://commons.wikimedia.org/wiki/File:%E8%99%8E%E5%A4%B4%E9%95%87%E8%99%8E%E5%A4%B4%E5%B1%B1.jpg",
+   "file": "虎头旅游景区.jpg",
+   "bytes": 244133
+  },
+  {
+   "name": "北极村旅游景区",
+   "title": "File:北极村的童话世界 QQ696847 - panoramio.jpg",
+   "term": "北极村",
+   "w": 1280,
+   "h": 853,
+   "license": "CC BY 3.0",
+   "artist": "funcn",
+   "page": "https://commons.wikimedia.org/wiki/File:%E5%8C%97%E6%9E%81%E6%9D%91%E7%9A%84%E7%AB%A5%E8%AF%9D%E4%B8%96%E7%95%8C_QQ696847_-_panoramio.jpg",
+   "file": "北极村旅游景区.jpg",
+   "bytes": 49685
+  },
+  {
+   "name": "镜泊湖景区",
+   "title": "File:镜泊湖大街 1.jpg",
+   "term": "镜泊湖",
+   "w": 4000,
+   "h": 3000,
+   "license": "CC0",
+   "artist": "호고호",
+   "page": "https://commons.wikimedia.org/wiki/File:%E9%95%9C%E6%B3%8A%E6%B9%96%E5%A4%A7%E8%A1%97_1.jpg",
+   "file": "镜泊湖景区.jpg",
+   "bytes": 177349
+  },
+  {
+   "name": "五大连池景区",
+   "title": "File:五大连池镇 wu da lian chi - panoramio (1).jpg",
+   "term": "五大连池",
+   "w": 2017,
+   "h": 1491,
+   "license": "CC BY-SA 3.0",
+   "artist": "wanghongliu",
+   "page": "https://commons.wikimedia.org/wiki/File:%E4%BA%94%E5%A4%A7%E8%BF%9E%E6%B1%A0%E9%95%87_wu_da_lian_chi_-_panoramio_(1).jpg",
+   "file": "五大连池景区.jpg",
+   "bytes": 143057
+  },
+  {
+   "name": "太阳岛景区",
+   "title": "File:哈尔滨太阳岛景区入口, 2010-01-10.jpg",
+   "term": "太阳岛景区",
+   "w": 4000,
+   "h": 3000,
+   "license": "CC BY 3.0",
+   "artist": "江上清风1961",
+   "page": "https://commons.wikimedia.org/wiki/File:%E5%93%88%E5%B0%94%E6%BB%A8%E5%A4%AA%E9%98%B3%E5%B2%9B%E6%99%AF%E5%8C%BA%E5%85%A5%E5%8F%A3,_2010-01-10.jpg",
+   "file": "太阳岛景区.jpg",
+   "bytes": 87736
+  }
+ ],
+ "skipped": [
+  {
+   "name": "扎龙生态旅游区",
+   "reason": "无候选"
+  },
+  {
+   "name": "林海奇石景区",
+   "reason": "无候选"
+  }
+ ]
+}

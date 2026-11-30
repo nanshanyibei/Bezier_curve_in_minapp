@@ -1,0 +1,48 @@
+{
+ "prov": "630000",
+ "updatedAt": 1795682437763,
+ "selected": [
+  {
+   "name": "互助土族故土园旅游区",
+   "title": "File:Yòuníng3.jpg",
+   "term": "互助土族",
+   "w": 2816,
+   "h": 2112,
+   "license": "CC BY-SA 4.0",
+   "artist": "NoGhost",
+   "page": "https://commons.wikimedia.org/wiki/File:Y%C3%B2un%C3%ADng3.jpg",
+   "file": "互助土族故土园旅游区.jpg",
+   "bytes": 228568
+  },
+  {
+   "name": "塔尔寺景区",
+   "title": "File:塔尔寺07.jpg",
+   "term": "塔尔寺景区",
+   "w": 4000,
+   "h": 3000,
+   "license": "CC BY-SA 4.0",
+   "artist": "西安兵马俑",
+   "page": "https://commons.wikimedia.org/wiki/File:%E5%A1%94%E5%B0%94%E5%AF%BA07.jpg",
+   "file": "塔尔寺景区.jpg",
+   "bytes": 168335
+  },
+  {
+   "name": "青海湖风景区",
+   "title": "File:青海湖航拍.jpg",
+   "term": "青海湖",
+   "w": 3840,
+   "h": 2160,
+   "license": "CC BY-SA 4.0",
+   "artist": "三猎",
+   "page": "https://commons.wikimedia.org/wiki/File:%E9%9D%92%E6%B5%B7%E6%B9%96%E8%88%AA%E6%8B%8D.jpg",
+   "file": "青海湖风景区.jpg",
+   "bytes": 50735
+  }
+ ],
+ "skipped": [
+  {
+   "name": "阿咪东索景区",
+   "reason": "无候选"
+  }
+ ]
+}

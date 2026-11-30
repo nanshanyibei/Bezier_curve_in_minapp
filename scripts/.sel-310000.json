@@ -1,0 +1,60 @@
+{
+ "prov": "310000",
+ "updatedAt": 1795681732828,
+ "selected": [
+  {
+   "name": "东方明珠广播电视塔",
+   "title": "File:东方明珠广播电视塔.jpg",
+   "term": "东方明珠广播电视塔",
+   "w": 1200,
+   "h": 1600,
+   "license": "CC BY-SA 2.0",
+   "artist": "Stephanie Kroos from Glattfelden, CH",
+   "page": "https://commons.wikimedia.org/wiki/File:%E4%B8%9C%E6%96%B9%E6%98%8E%E7%8F%A0%E5%B9%BF%E6%92%AD%E7%94%B5%E8%A7%86%E5%A1%94.jpg",
+   "file": "东方明珠广播电视塔.jpg",
+   "bytes": 100193
+  },
+  {
+   "name": "中国共产党一大·二大·四大纪念馆景区",
+   "title": "File:18th National Congress of the Communist Party of China.jpg",
+   "term": "中国共产",
+   "w": 3456,
+   "h": 2304,
+   "license": "Public domain",
+   "artist": "Dong Fang",
+   "page": "https://commons.wikimedia.org/wiki/File:18th_National_Congress_of_the_Communist_Party_of_China.jpg",
+   "file": "中国共产党一大·二大·四大纪念馆景区.jpg",
+   "bytes": 157953
+  },
+  {
+   "name": "上海科技馆",
+   "title": "File:20191221上海科技馆.jpg",
+   "term": "上海科技馆",
+   "w": 4032,
+   "h": 3024,
+   "license": "CC BY-SA 4.0",
+   "artist": "MasaneMiyaPA",
+   "page": "https://commons.wikimedia.org/wiki/File:20191221%E4%B8%8A%E6%B5%B7%E7%A7%91%E6%8A%80%E9%A6%86.jpg",
+   "file": "上海科技馆.jpg",
+   "bytes": 197639
+  },
+  {
+   "name": "上海野生动物园",
+   "title": "File:上海野生动物园进口处个地球.jpg",
+   "term": "上海野生动物园",
+   "w": 9504,
+   "h": 6336,
+   "license": "CC BY-SA 4.0",
+   "artist": "Lt2818",
+   "page": "https://commons.wikimedia.org/wiki/File:%E4%B8%8A%E6%B5%B7%E9%87%8E%E7%94%9F%E5%8A%A8%E7%89%A9%E5%9B%AD%E8%BF%9B%E5%8F%A3%E5%A4%84%E4%B8%AA%E5%9C%B0%E7%90%83.jpg",
+   "file": "上海野生动物园.jpg",
+   "bytes": 145328
+  }
+ ],
+ "skipped": [
+  {
+   "name": "西沙明珠湖景区",
+   "reason": "无候选"
+  }
+ ]
+}

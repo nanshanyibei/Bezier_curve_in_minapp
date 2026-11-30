@@ -116,7 +116,7 @@ function fetchCloud(key) {
   if (!envReady()) return Promise.resolve(null);
   let db;
   try {
-    db = wx.cloud.database();
+    db = wx.cloud.database({ env: config.WX_CLOUD_ENV });
   } catch (e) {
     return Promise.resolve(null);
   }
