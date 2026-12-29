@@ -66,6 +66,10 @@ Page({
     wx.navigateTo({ url: '/pages/my/privacy/privacy' });
   },
 
+  onBackup() {
+    wx.navigateTo({ url: '/pages/my/backup/backup' });
+  },
+
   onAbout() {
     wx.showModal({
       title: '关于',

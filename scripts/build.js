@@ -42,6 +42,7 @@ const PROD_PAGES = [
   'pages/wardrobe/outfit/detail/detail',
   'pages/my/my',
   'pages/my/privacy/privacy',
+  'pages/my/backup/backup',
   'pages/food/food',
   'pages/food/detail/detail',
   'pages/food/favorites/favorites',

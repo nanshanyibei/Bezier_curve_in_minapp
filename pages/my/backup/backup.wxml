@@ -1,0 +1,38 @@
+<view class="page">
+
+  <view class="card">
+    <view class="card-title">数据概览</view>
+    <view class="stats-row">
+      <view class="stats-item">
+        <view class="stats-num">{{count}}</view>
+        <view class="text-dim">日记篇数</view>
+      </view>
+      <view class="stats-item">
+        <view class="stats-num">{{chars}}</view>
+        <view class="text-dim">累计字数</view>
+      </view>
+    </view>
+    <view class="text-dim">上次导出：{{lastExportText}}</view>
+    <view class="text-dim">上次恢复：{{lastRestoreText}}</view>
+  </view>
+
+  <view class="card">
+    <view class="card-title">导出全部日记（Markdown）</view>
+    <view class="text-dim tip">按日期时间线生成单个 md 文件，转发到电脑后可直接放入 Obsidian。</view>
+    <button class="btn act-btn" disabled="{{busy}}" bindtap="onExportMd">导出 Markdown</button>
+  </view>
+
+  <view class="card">
+    <view class="card-title">导出 JSON 备份</view>
+    <view class="text-dim tip">含日期、正文与更新时间，用于在本小程序恢复，也可自行留存。</view>
+    <button class="btn-ghost act-btn" disabled="{{busy}}" bindtap="onExportJson">导出 JSON 备份</button>
+  </view>
+
+  <view class="card">
+    <view class="card-title">从 JSON 恢复</view>
+    <view class="text-dim tip">先把备份文件发到「文件传输助手」，再从这里选择。按更新时间合并，不会覆盖本地更新的内容。</view>
+    <button class="btn-ghost act-btn" disabled="{{busy}}" bindtap="onImportJson">选择备份文件</button>
+  </view>
+
+  <view class="footer text-dim">导出文件只保存在本机或聊天记录中，不会上传到任何服务器</view>
+</view>

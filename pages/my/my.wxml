@@ -39,6 +39,14 @@
     <text class="row-arrow">›</text>
   </view>
 
+  <view class="card row" bindtap="onBackup">
+    <view class="row-main">
+      <view class="row-title">数据备份与恢复</view>
+      <view class="text-dim">导出日记 Markdown / JSON 备份 / 从备份恢复</view>
+    </view>
+    <text class="row-arrow">›</text>
+  </view>
+
   <view class="card row" bindtap="onPrivacy">
     <view class="row-main">
       <view class="row-title">隐私保护指引</view>

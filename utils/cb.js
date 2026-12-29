@@ -311,16 +311,29 @@ function removeDoc(collectionName, id) {
   });
 }
 
-/** 清空当前用户在某个集合的全部文档；返回删除条数（-1 表示失败） */
+/**
+ * 清空当前用户在某个集合的全部文档；返回删除条数（-1 表示失败）
+ * 集合不存在（-502005）视为 0 条，避免「从未用过某功能」被误报为删除失败。
+ */
 function clearCollection(collectionName) {
   return ready().then(() => {
     if (!envConfigured()) return -1;
-    // 客户端无 where().remove()，只能逐条删
-    return fetchAll(collectionName).then((docs) => {
-      if (!docs) return -1;
-      const col = db().collection(collectionName);
-      const jobs = docs.map((d) => col.doc(d._id).remove().catch(() => null));
-      return Promise.all(jobs).then((rs) => rs.filter(Boolean).length);
+    // 先用 count 判断是否为空/不存在，避免对未建集合 fetchAll 拿不到错误码
+    return db().collection(collectionName).count().then((res) => {
+      if (!res || !res.total) return 0;
+      // 客户端无 where().remove()，只能逐条删
+      return fetchAll(collectionName).then((docs) => {
+        if (!docs) return -1;
+        const col = db().collection(collectionName);
+        const jobs = docs.map((d) => col.doc(d._id).remove().catch(() => null));
+        return Promise.all(jobs).then((rs) => rs.filter(Boolean).length);
+      });
+    }).catch((err) => {
+      const msg = (err && (err.errMsg || err.message)) || '';
+      const code = err && err.errCode;
+      if (code === -502005 || /not exist|collection not found|COLLECTION_NOT_EXIST/i.test(msg)) return 0;
+      console.error('[cb] 清空集合失败:', collectionName, msg);
+      return -1;
     });
   });
 }

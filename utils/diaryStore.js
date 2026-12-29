@@ -79,6 +79,37 @@ function getRange(days) {
     .map(function (e) { return { date: e.date, text: e.text }; });
 }
 
+/**
+ * 批量 upsert（备份恢复用）：按日期覆盖写入并推云
+ * entries: [{ date, text, updatedAt }]，保留条目自带时间戳
+ * 返回实际写入条数
+ */
+function setEntries(entries) {
+  const list = (entries || []).filter(function (e) {
+    return e && e.date && typeof e.text === 'string' && e.text.trim();
+  });
+  if (!list.length) return 0;
+  const map = {};
+  loadAll().forEach(function (e) { map[e.date] = e; });
+  list.forEach(function (e) {
+    map[e.date] = {
+      date: e.date,
+      text: e.text.trim(),
+      updatedAt: e.updatedAt || Date.now()
+    };
+  });
+  saveAll(Object.keys(map).map(function (k) { return map[k]; }));
+  list.forEach(function (e) {
+    var cur = map[e.date];
+    cb.setDoc('diaries', e.date, {
+      date: cur.date,
+      text: cur.text,
+      updatedAt: cur.updatedAt
+    });
+  });
+  return list.length;
+}
+
 /** 统计：总篇数、总字数 */
 function stats() {
   const entries = loadAll().filter(function (e) { return e.text; });
@@ -118,4 +149,4 @@ function pullCloud() {
   });
 }
 
-module.exports = { KEY, today, list, save, get, getRange, stats, pullCloud };
+module.exports = { KEY, today, list, save, get, getRange, setEntries, stats, pullCloud };

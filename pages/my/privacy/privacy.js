@@ -1,15 +1,10 @@
-const travelStore = require('../../../utils/travelStore');
-const diaryStore = require('../../../utils/diaryStore');
-const wardrobeStore = require('../../../utils/wardrobeStore');
-const outfitStore = require('../../../utils/outfitStore');
-const cb = require('../../../utils/cb');
+const wipe = require('../../../utils/wipe');
 
-// 对话记录本地缓存键（与 assistant 页保持一致）
-const CHAT_KEYS = ['chat.messages', 'chat.updatedAt'];
+const VERSION = '1.2.0';
 
 Page({
   data: {
-    version: '1.0.0'
+    version: VERSION
   },
 
   /** 清除数据：区分「本机缓存」和「云端数据」两档 */
@@ -18,7 +13,7 @@ Page({
       itemList: ['清除本机缓存（云端保留）', '删除云端数据（彻底删除）'],
       success: (res) => {
         if (res.tapIndex === 0) this.clearLocal();
-        else if (res.tapIndex === 1) this.clearCloud();
+        else if (res.tapIndex === 1) this.confirmCloud();
       }
     });
   },
@@ -31,51 +26,73 @@ Page({
       confirmColor: '#ef7d7d',
       success: (res) => {
         if (!res.confirm) return;
-        wx.removeStorageSync(diaryStore.KEY);
-        wx.removeStorageSync(travelStore.KEY);
-        wx.removeStorageSync(wardrobeStore.KEY);
-        wx.removeStorageSync(outfitStore.KEY);
-        CHAT_KEYS.forEach((k) => wx.removeStorageSync(k));
+        wipe.wipeLocal();
         wx.showToast({ title: '已清除本机缓存', icon: 'success' });
       }
     });
   },
 
-  clearCloud() {
+  /** 第一步确认：列出删除范围并引导先做备份 */
+  confirmCloud() {
     wx.showModal({
       title: '删除云端数据',
-      content: '将永久删除云端保存的全部日记、旅行标记、衣橱与搭配数据、对话记录，无法恢复。',
-      confirmText: '全部删除',
+      content: '将永久删除云端保存的全部日记、旅行足迹与回忆照片、路线、景区标记、衣橱与搭配、今天吃什么数据、对话记录，无法恢复。\n\n建议先到「数据备份与恢复」导出 JSON 备份。',
+      cancelText: '取消',
+      confirmText: '继续删除',
       confirmColor: '#ef7d7d',
       success: (res) => {
         if (!res.confirm) return;
-        wx.showLoading({ title: '正在删除' });
-        Promise.all([
-          cb.clearCollection('diaries'),
-          cb.clearCollection('marks'),
-          cb.clearCollection('wardrobe'),
-          cb.clearCollection('wardrobe_outfits'),
-          cb.clearCollection('chats')
-        ]).then((r) => {
-          wx.hideLoading();
-          const failed = r.some((n) => n < 0);
-          // 云端删干净了才清本地，避免本地没了云端还在
-          if (!failed) {
-            wx.removeStorageSync(diaryStore.KEY);
-            wx.removeStorageSync(travelStore.KEY);
-            wx.removeStorageSync(wardrobeStore.KEY);
-            wx.removeStorageSync(outfitStore.KEY);
-            CHAT_KEYS.forEach((k) => wx.removeStorageSync(k));
-          }
-          wx.showToast({
-            title: failed ? '部分删除失败，请检查网络' : '已删除云端数据',
-            icon: failed ? 'none' : 'success'
-          });
-        }).catch(() => {
-          wx.hideLoading();
-          wx.showToast({ title: '删除失败，请检查网络', icon: 'none' });
-        });
+        this.confirmCloudAgain();
       }
+    });
+  },
+
+  /** 第二步确认：不可恢复 */
+  confirmCloudAgain() {
+    wx.showModal({
+      title: '再次确认',
+      content: '云端数据将被永久删除，且本机对应缓存也会清空。确定继续？',
+      confirmText: '永久删除',
+      confirmColor: '#ef7d7d',
+      success: (res) => {
+        if (!res.confirm) return;
+        this.doWipeCloud();
+      }
+    });
+  },
+
+  doWipeCloud() {
+    wx.showLoading({ title: '正在删除', mask: true });
+    wipe.wipeCloud().then((r) => {
+      wx.hideLoading();
+      if (r.ok) {
+        wipe.wipeLocal();
+        wx.showToast({ title: '已删除云端数据', icon: 'success' });
+        return;
+      }
+      if (r.reason === 'no-cloud') {
+        wx.showModal({
+          title: '未配置云端',
+          content: '当前未连接云端，无需删除。',
+          showCancel: false
+        });
+        return;
+      }
+      const failed = (r.collections || []).filter((c) => !c.ok).map((c) => c.name);
+      if (r.photos && !r.photos.ok) failed.push('回忆照片');
+      wx.showModal({
+        title: '部分数据删除失败',
+        content: '以下数据未能删除：' + (failed.join('、') || '未知') +
+          '。本机数据已保留，请检查网络后重试。',
+        showCancel: false
+      });
+    }).catch(() => {
+      wx.hideLoading();
+      wx.showModal({
+        title: '删除失败',
+        content: '请检查网络后重试。本机数据已保留。',
+        showCancel: false
+      });
     });
   }
 });

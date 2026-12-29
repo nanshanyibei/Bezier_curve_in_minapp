@@ -4,7 +4,7 @@
   "description": "使用贝塞尔曲线精确还原设计稿，使用纯css模拟微信小程序原生swiper组件部分功能。",
   "main": "app.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node --test \"tests/*.test.js\""
   },
   "repository": {
     "type": "git",
